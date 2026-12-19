@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bridgd Media Agency — Bridging Ideas. Building Brands.</title>
-<meta name="claude:search" content="A dark and red animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with the animated logo film, then a headline with video pills, an interactive services list, stacking process cards, selected work and a contact form.">
+<meta name="claude:search" content="A dark and red animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with the animated logo film, then a headline, an interactive services list, stacking process cards, selected work and a contact form.">
 <meta name="description" content="Bridgd Media Agency — a Karachi-based creative & marketing agency bridging ideas and building brands through strategy, creativity and meaningful connections.">
 <meta name="theme-color" content="#070707">
 <meta property="og:title" content="Bridgd Media Agency — Bridging Ideas. Building Brands.">
@@ -103,16 +103,11 @@ main>*:not(.hero){position:relative;z-index:2}
 @keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1.4)}}
 .sound-btn b{font-weight:500;font-size:10px;letter-spacing:.2em;margin-left:10px}
 
-/* headline with pills */
+/* headline */
 .headline{background:var(--black);color:#fff;padding:140px 0 120px}
 .big{font:500 clamp(44px,8.6vw,150px)/.98 var(--display);letter-spacing:-.055em}
 .big .ln{display:block;overflow:hidden;padding:.05em 0 .12em;margin:-.05em 0 -.12em}
 .big .in{display:block}
-.pill{display:inline-block;width:1.5em;height:.72em;border-radius:99px;overflow:hidden;vertical-align:-.01em;position:relative;margin:0 .05em;background:#1a1a1a}
-.pill video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pill.red{background:linear-gradient(120deg,#9b0d17,#f0444b 55%,#ff8a8f)}
-.pill svg{position:absolute;inset:0;width:100%;height:100%}
-.pill .flow{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-dasharray:.3 .7;animation:flow 2.6s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-1}}
 .h-foot{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;margin-top:80px;padding-top:36px;border-top:1px solid var(--line-d)}
 .h-foot p{font-size:clamp(16px,1.4vw,19px);max-width:540px}
@@ -236,6 +231,7 @@ main>*:not(.hero){position:relative;z-index:2}
 .cta .container{position:relative;z-index:1}
 
 /* contact */
+.c-logo{display:block;width:min(280px,70%);height:auto;margin-top:48px}
 .contact{background:var(--paper,#f4f2ee)}
 .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:100px}
 .contact h2{margin:24px 0}
@@ -364,8 +360,8 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 <section class="headline" id="headline">
   <div class="container">
     <h1 class="big" aria-label="Bridging ideas. Building brands.">
-      <span class="ln"><span class="in">Bridging <i class="pill" aria-hidden="true"><video id="pillVideo" src="assets/logo-intro.mp4" muted loop playsinline autoplay preload="metadata"></video></i> <em>ideas.</em></span></span>
-      <span class="ln"><span class="in">Building <i class="pill red" aria-hidden="true"><svg viewBox="0 0 150 72" preserveAspectRatio="none"><path class="flow" pathLength="1" d="M-5 52 C 30 52, 40 14, 75 32 S 120 64, 155 20"/></svg></i> <em>brands.</em></span></span>
+      <span class="ln"><span class="in">Bridging <em>ideas.</em></span></span>
+      <span class="ln"><span class="in">Building <em>brands.</em></span></span>
     </h1>
     <div class="h-foot">
       <p data-reveal>We connect creativity with strategy to build brands that stand out, connect and grow. From bold ideas to meaningful brand experiences, we help businesses move forward.</p>
@@ -502,6 +498,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
       <div class="c-item" data-reveal><div><span>Location</span><strong>Karachi, Pakistan</strong></div><b>●</b></div>
     </div>
     <div data-reveal><div class="socials light"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
+    <img class="c-logo" data-reveal src="assets/bridgd-logo-maroon.png" alt="Bridgd Media Agency logo" width="1104" height="450" loading="lazy">
   </div>
   <div class="form-card" data-reveal>
     <h3>Tell us about your project</h3><p>Fill this in and it opens a ready-to-send email to our team.</p>
@@ -577,16 +574,15 @@ const play=v=>{const p=v.play();if(p&&p.catch)p.catch(()=>{})};
 /* hero film */
 const hv=$('#heroVideo'),hs=$('#heroSound');play(hv);
 hs.addEventListener('click',()=>{hv.muted=!hv.muted;hs.classList.toggle('on',!hv.muted);if(!hv.muted){hv.currentTime=0;play(hv)}});
-/* pill video: loops the moment the logo is formed */
-const pv=$('#pillVideo');
-if(pv){pv.addEventListener('loadedmetadata',()=>{pv.currentTime=5.4});pv.addEventListener('timeupdate',()=>{if(pv.currentTime>9.4)pv.currentTime=5.4});play(pv)}
 
 /* menu text + marquees */
 $$('.marquee').forEach(m=>{
   const track=$('.mq-track',m);const unit=track.innerHTML;track.innerHTML=unit.repeat(6);
-  const dir=+m.dataset.mq||1;let x=0,boost=0;const w=()=>track.scrollWidth/6;
+  const dir=+m.dataset.mq||1;let x=0,boost=0,ww=0,vis=true;const measure=()=>{ww=track.scrollWidth/6};measure();addEventListener('resize',measure);addEventListener('load',measure);
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting}).observe(m);
   if(lenis)lenis.on('scroll',e=>{boost=Math.min(Math.abs(e.velocity)*.25,8)});
-  (function loop(){if(!reduce){x-=(.6+boost)*dir;boost*=.92;const ww=w();if(x<=-ww)x+=ww;if(x>0)x-=ww;track.style.transform='translateX('+x+'px)'}requestAnimationFrame(loop)})();
+  track.style.willChange='transform';
+  (function loop(){if(!reduce&&vis&&ww){x-=(.6+boost)*dir;boost*=.92;if(x<=-ww)x+=ww;if(x>0)x-=ww;track.style.transform='translate3d('+x+'px,0,0)'}requestAnimationFrame(loop)})();
 });
 
 /* cursor + magnetic */
@@ -653,10 +649,9 @@ if(anim){
   gsap.to('#heroBar',{opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'+=40%',scrub:true}});
   ScrollTrigger.create({trigger:'#headline',start:'top top',onEnter:()=>hv.pause(),onLeaveBack:()=>play(hv)});
 
-  // headline: lines rise, pills grow
+  // headline: lines rise
   gsap.timeline({scrollTrigger:{trigger:'.big',start:'top 80%'}})
-    .from('.big .in',{yPercent:110,duration:1.3,ease:'expo.out',stagger:.14})
-    .fromTo('.pill',{width:0},{width:'1.5em',duration:1.3,ease:'expo.out',stagger:.18},'-=1');
+    .from('.big .in',{yPercent:110,duration:1.3,ease:'expo.out',stagger:.14});
 
   // generic reveals (batched so neighbours stagger)
   ScrollTrigger.batch('[data-reveal]',{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:1.1,ease:'expo.out',stagger:.09})});
@@ -677,7 +672,7 @@ if(anim){
   // process cards stack and settle back
   const cards=$$('.card');
   cards.forEach((c,i)=>{const n=cards[i+1];if(!n)return;
-    gsap.to(c,{scale:.94,filter:'brightness(.82)',ease:'none',scrollTrigger:{trigger:n,start:'top 85%',end:'top '+(110+(i+1)*26)+'px',scrub:true}})});
+    gsap.to(c,{scale:.95,ease:'none',scrollTrigger:{trigger:n,start:'top 85%',end:'top '+(110+(i+1)*26)+'px',scrub:true}})});
 
   // big words
   gsap.fromTo('#ctaBg',{xPercent:10},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.cta',start:'top bottom',end:'bottom top',scrub:true}});
