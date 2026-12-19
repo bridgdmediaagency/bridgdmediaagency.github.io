@@ -67,8 +67,8 @@ p{color:var(--muted)}
 header{position:fixed;inset:0 0 auto;z-index:100;transition:transform .6s var(--ease),background .4s}
 header.scrolled{background:rgba(7,7,7,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line-d)}
 header.hide{transform:translateY(-100%)}
-nav{height:84px;display:flex;align-items:center;justify-content:space-between}
-.brand img{height:44px;width:auto}
+nav{height:92px;display:flex;align-items:center;justify-content:space-between}
+.brand img{height:62px;width:auto;display:block}
 .navlinks{display:flex;align-items:center;gap:4px}
 .navlinks a{position:relative;color:#d6d6d6;font-size:14px;padding:8px 14px;transition:color .3s}
 .navlinks a:not(.navbtn):after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
@@ -267,12 +267,12 @@ a.c-item:hover b{background:var(--red);border-color:var(--red);color:#fff;transf
 /* footer */
 footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;position:relative}
 .footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:70px}
-.footer-brand img{height:68px;width:auto}
+.footer-brand img{height:96px;width:auto}
 .footer-brand p{color:#888;font-size:14px;max-width:330px;margin-top:22px}
 .footer-col h4{font:500 11px var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;color:#666}
 .footer-col a{display:block;color:#ccc;font-size:14px;margin:10px 0;transition:.3s}
 .footer-col a:hover{color:var(--red);transform:translateX(4px)}
-.footer-logo{background:var(--paper);border-radius:20px;margin:10px 0 34px;padding:clamp(36px,6vw,90px) 24px;display:flex;justify-content:center}
+.footer-logo{background:linear-gradient(120deg,#6e060e,#a30d18 55%,#c4121d);border-radius:20px;margin:10px 0 34px;padding:clamp(36px,6vw,90px) 24px;display:flex;justify-content:center}
 .footer-logo img{width:min(560px,70%);height:auto;display:block}
 .footer-word{display:flex;justify-content:center;align-items:flex-end;font:500 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);margin:20px 0 -2vw;user-select:none;white-space:nowrap}
 .footer-word>span{display:inline-block}
@@ -306,7 +306,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 @media(max-width:680px){
   .container{width:calc(100% - 40px)}
   .section{padding:96px 0}
-  nav{height:72px}.brand img{height:38px}
+  nav{height:76px}.brand img{height:52px}
   .headline{padding:90px 0 90px}
   .h-foot{margin-top:50px}
   .hero-bar .scroll-cue,.hero-bar .loc{display:none}.hero-bar{justify-content:center}
@@ -522,7 +522,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
       <div class="footer-col"><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#work">Our work</a><a href="#contact">Contact</a></div>
       <div class="footer-col"><h4>Connect</h4><a href="mailto:bridgdmediaagency@gmail.com">Email us</a><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
-    <div class="footer-logo" id="footWord"><img src="assets/bridgd-logo-maroon.svg" alt="Bridgd Media Agency" width="266" height="108" loading="lazy"></div>
+    <div class="footer-logo" id="footWord"><img src="assets/bridgd-logo-white.svg" alt="Bridgd Media Agency" width="266" height="108" loading="lazy"></div>
     <div class="footer-bottom"><span>© <span id="year"></span> Bridgd Media Agency. All rights reserved.</span><span>Bridging ideas. Building brands.</span><button class="to-top" id="toTop" aria-label="Back to top">↑</button></div>
   </div>
 </footer>
