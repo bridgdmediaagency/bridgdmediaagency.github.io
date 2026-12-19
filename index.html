@@ -458,6 +458,71 @@ nav{height:84px}
   .form-card{padding:30px 22px}
   .cta-wrap{width:210px;height:210px}.cta-circle{width:150px;height:150px}
 }
+
+/* ===== v4: much bigger type, chip labels, big mail footer ===== */
+body{font-size:21px}
+.eyebrow{font-size:clamp(18px,1.7vw,24px);letter-spacing:.14em;font-weight:700;padding:12px 24px 12px 20px;border-radius:100px;background:rgba(240,68,75,.12);border:1.5px solid rgba(240,68,75,.4);color:var(--ink)}
+.eyebrow:before{width:12px;height:12px}
+.mindset .eyebrow,.work .eyebrow,.headline .eyebrow{color:#fff;background:rgba(240,68,75,.2)}
+.cta .eyebrow{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.55);color:#fff}
+.head h2,.why h2,.contact h2{margin-top:30px}
+h2{font-size:clamp(52px,8vw,128px)}
+.lead{font-size:clamp(22px,2vw,30px);line-height:1.5}
+.h-foot p{font-size:clamp(22px,2vw,30px);line-height:1.5}
+.about-copy .lead{font-size:clamp(25px,2.3vw,34px)}
+.about-copy p+p{font-size:22px}
+.statement{font-size:clamp(38px,5.6vw,86px)}
+.dots-card p{font-size:20px}
+.svc-row .t{font-size:clamp(34px,4vw,64px)}
+.svc-more p{font-size:21px}
+.svc-panel p{font-size:22px}
+.svc-panel .p-lab{font-size:16px}
+.svc-panel h3{font-size:clamp(42px,4.4vw,70px)}
+.mind-foot .lead{font-size:clamp(22px,2vw,30px);max-width:760px}
+.card .st{font-size:18px}
+.card p{font-size:clamp(22px,2vw,28px)}
+.why-item strong{font-size:clamp(30px,2.9vw,42px)}
+.why-item p{font-size:21px}
+.project-info small{font-size:16px}
+.project-info h3{font-size:clamp(34px,3.6vw,54px)}
+.project-info p{font-size:20px}
+.cta p{font-size:clamp(22px,2vw,30px)}
+.btn{font-size:16px;padding:22px 34px}
+.textlink{font-size:16px}
+.navlinks a{font-size:17px}
+.navlinks .navbtn{font-size:16px}
+.c-item span{font-size:15px}
+.c-item strong{font-size:clamp(22px,2vw,28px)}
+.form-card h3{font-size:42px}.form-card>p{font-size:19px}
+.field input,.field textarea,.field select,.field label{font-size:20px}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label,.field.sel label{font-size:14px}
+.footer-brand p{font-size:20px}
+.footer-col h4{font-size:15px}
+.footer-col a{font-size:21px}
+.footer-bottom{font-size:14px}
+.mm-foot{font-size:19px}
+.hero-bar{font-size:14px}
+.eyebrow{white-space:nowrap;align-self:flex-start;width:fit-content}
+.lab-row{grid-template-columns:1fr;gap:30px}
+.about-grid{grid-template-columns:1fr 1fr;gap:60px}.about-grid .about-copy{grid-column:1}
+@media(max-width:1000px){.about-grid{grid-template-columns:1fr;gap:44px}}
+@media(max-width:680px){.eyebrow{letter-spacing:.08em;font-size:15px}}
+/* big mail footer */
+.foot-mail{display:block;margin:10px 0 50px;padding:clamp(34px,5vw,70px) clamp(24px,4vw,60px);border-radius:28px;background:linear-gradient(120deg,#7a0a12,#c4121d 60%,#f0444b);color:#fff;position:relative;overflow:hidden;transition:transform .6s var(--ease)}
+.foot-mail:hover{transform:translateY(-6px)}
+.foot-mail small{display:block;font-size:clamp(16px,1.5vw,22px);letter-spacing:.18em;text-transform:uppercase;font-weight:600;opacity:.85}
+.foot-mail span{display:block;font:500 clamp(64px,13vw,220px)/.95 var(--display);letter-spacing:-.06em;margin:14px 0 18px}
+.foot-mail span em{color:#fff}
+.foot-mail b{display:inline-block;font:600 clamp(20px,2.6vw,38px) var(--display);letter-spacing:-.02em;border-bottom:2px solid rgba(255,255,255,.7);padding-bottom:4px;word-break:break-all}
+@media(max-width:680px){
+  body{font-size:19px}
+  .eyebrow{font-size:16px;padding:10px 18px 10px 16px}
+  .statement{font-size:clamp(34px,9vw,46px)}
+  .h-foot p,.lead,.cta p{font-size:21px}
+  .svc-row .t{font-size:32px}
+  .card p{font-size:21px}.why-item p{font-size:19px}
+  .foot-mail span{font-size:22vw}
+}
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
   .sw{opacity:1}
@@ -660,7 +725,7 @@ nav{height:84px}
       <div class="footer-col"><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#work">Our work</a><a href="#contact">Contact</a></div>
       <div class="footer-col"><h4>Connect</h4><a href="mailto:bridgdmediaagency@gmail.com">Email us</a><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
-    <div class="footer-logo" id="footWord"><img src="assets/bridgd-logo-white.svg" alt="Bridgd Media Agency" width="266" height="108" loading="lazy"></div>
+    <a class="foot-mail" id="footWord" href="mailto:bridgdmediaagency@gmail.com"><small>Got a project?</small><span>Say hello<em>.</em></span><b>bridgdmediaagency@gmail.com ↗</b></a>
     <div class="footer-bottom"><span>© <span id="year"></span> Bridgd Media Agency. All rights reserved.</span><span>Bridging ideas. Building brands.</span><button class="to-top" id="toTop" aria-label="Back to top">↑</button></div>
   </div>
 </footer>
@@ -817,7 +882,7 @@ if(anim){
 
   // big words
   gsap.fromTo('#ctaBg',{xPercent:10},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.cta',start:'top bottom',end:'bottom top',scrub:true}});
-  gsap.from('#footWord img',{yPercent:30,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'#footWord',start:'top 95%'}});
+  gsap.from('#footWord>*',{yPercent:40,opacity:0,duration:1.2,ease:'expo.out',stagger:.12,scrollTrigger:{trigger:'#footWord',start:'top 95%'}});
 
   addEventListener('load',()=>ScrollTrigger.refresh());
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
