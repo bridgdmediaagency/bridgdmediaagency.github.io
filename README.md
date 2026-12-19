@@ -18,8 +18,6 @@ A one-page, fully animated agency website (logo-film intro, smooth scrolling, sc
 
 ## Contact details used
 - Email: bridgdmediaagency@gmail.com
-- Phone / WhatsApp: +92 336 6870338
-
 ## Before launch
 - Replace the stock photos in **Selected Work** and **About** with real Bridgd projects.
 - Add Instagram / LinkedIn / Facebook links in the footer once ready.
