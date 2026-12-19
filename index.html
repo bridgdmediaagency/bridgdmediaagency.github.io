@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bridgd Media Agency — Bridging Ideas. Building Brands.</title>
-<meta name="claude:search" content="A dark, animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with the animated logo film as the hero, then shows the services, the working process, selected work and a contact form. Black and red agency look with smooth scroll animations.">
+<meta name="claude:search" content="A dark and red animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with the animated logo film, then a headline with video pills, an interactive services list, stacking process cards, selected work and a contact form.">
 <meta name="description" content="Bridgd Media Agency — a Karachi-based creative & marketing agency bridging ideas and building brands through strategy, creativity and meaningful connections.">
 <meta name="theme-color" content="#070707">
 <meta property="og:title" content="Bridgd Media Agency — Bridging Ideas. Building Brands.">
@@ -12,249 +12,244 @@
 <meta property="og:image" content="assets/intro-poster.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
 <style>
 :root{
-  --red:#f0444b;--red2:#c4121d;--deep:#5a0007;--black:#070707;--ink:#121212;--paper:#f4f2ee;--stone:#e8e5df;
-  --muted:#7a7a7a;--line:rgba(18,18,18,.12);--line-d:rgba(255,255,255,.1);
-  --display:"Aeonik","General Sans","Helvetica Neue",Helvetica,Arial,sans-serif;--body:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;--serif:"Addington CF","Instrument Serif",Georgia,serif;
+  --red:#f0444b;--red2:#c4121d;--black:#070707;--ink:#121212;--paper:#f4f2ee;--stone:#e8e5df;--muted:#6f6f6f;
+  --line:rgba(18,18,18,.12);--line-d:rgba(255,255,255,.12);
+  --display:"Aeonik","General Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;
+  --serif:"Addington CF","Instrument Serif",Georgia,serif;
   --max:1320px;--ease:cubic-bezier(.22,1,.36,1)
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%;overflow-x:clip}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
-html{overflow-x:clip}body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
-body.locked{overflow:hidden}
-a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
-button{font:inherit;cursor:pointer}
+body{font-family:var(--body);background:var(--paper);color:var(--ink);line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}button{font:inherit;cursor:pointer}
 ::selection{background:var(--red);color:#fff}
 .container{width:min(var(--max),calc(100% - 64px));margin:auto}
-.section{padding:140px 0;position:relative}
-.dark{background:var(--black);color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:500}
 .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(240,68,75,.18)}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.05em;line-height:.92;font-weight:500}
-h1 em,h2 em{letter-spacing:-.02em;font-size:1.06em;line-height:.8}
-h2{font-size:clamp(40px,5.8vw,88px)}
-h3{font-size:26px;letter-spacing:-.04em}
-em,.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
-.red{color:var(--red)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.05em;line-height:.96;font-weight:500}
+h2{font-size:clamp(40px,6vw,92px)}
+em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--red);font-size:1.06em}
 p{color:var(--muted)}
-.lead{font-size:clamp(17px,1.6vw,21px);line-height:1.65;max-width:560px}
-.dark p{color:#9a9a9a}
-/* line mask reveal helpers */
-.ln{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
-.ln>span{display:inline-block;will-change:transform}
-.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;max-width:520px}
+.dark p,.on-dark p{color:#a3a3a3}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .06em .22em;margin:0 -.06em -.22em}
 .w>span{display:inline-block}
+.sw{opacity:.14}
+.js [data-reveal]{opacity:0;transform:translateY(40px)}
 
-/* ---------- buttons ---------- */
-.btn{position:relative;display:inline-flex;align-items:center;gap:14px;padding:18px 26px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;overflow:hidden;isolation:isolate;border:1px solid transparent;transition:color .5s var(--ease),border-color .5s}
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:14px;padding:16px 24px;border-radius:100px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;overflow:hidden;isolation:isolate;border:1px solid transparent;transition:color .5s var(--ease),border-color .5s}
 .btn:before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:translateY(101%);transition:transform .55s var(--ease)}
 .btn:hover:before{transform:none}
-.btn .ar{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.16);transition:transform .5s var(--ease)}
-.btn:hover .ar{transform:rotate(45deg)}
-.btn-red{background:var(--red);color:#fff}.btn-red:before{background:#fff}.btn-red:hover{color:#111}.btn-red:hover .ar{background:rgba(0,0,0,.08)}
-.btn-ghost{border-color:rgba(255,255,255,.28);color:#fff}.btn-ghost:before{background:#fff}.btn-ghost:hover{color:#111}
+.btn .ar{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .5s var(--ease)}
+.btn:hover .ar{transform:rotate(45deg);background:rgba(0,0,0,.08)}
+.btn-red{background:var(--red);color:#fff}.btn-red:before{background:#fff}.btn-red:hover{color:#111}
+.btn-ghost{border-color:rgba(255,255,255,.3);color:#fff}.btn-ghost:before{background:#fff}.btn-ghost:hover{color:#111}
 .btn-dark{background:#111;color:#fff}.btn-dark:before{background:var(--red)}
 
-
-/* ---------- cursor ---------- */
-.cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:999;border-radius:50%;transform:translate(-50%,-50%)}
-.cursor{width:42px;height:42px;border:1px solid rgba(240,68,75,.7);transition:width .35s var(--ease),height .35s var(--ease),background .35s,border-color .35s;display:grid;place-items:center;font-size:10px;font-weight:500;letter-spacing:.14em;color:#fff;text-transform:uppercase}
+/* cursor + progress */
+.cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:999;border-radius:50%}
+.cursor{width:40px;height:40px;border:1px solid rgba(240,68,75,.8);display:grid;place-items:center;font-size:10px;font-weight:500;letter-spacing:.14em;color:#fff;text-transform:uppercase;transition:width .35s var(--ease),height .35s var(--ease),background .35s}
 .cursor-dot{width:6px;height:6px;background:var(--red)}
-.cursor.hover{width:74px;height:74px;background:rgba(240,68,75,.14);border-color:var(--red)}
-.cursor.view{width:96px;height:96px;background:var(--red);border-color:var(--red)}
+.cursor.hover{width:70px;height:70px;background:rgba(240,68,75,.14)}
+.cursor.view{width:92px;height:92px;background:var(--red)}
 @media (hover:none),(max-width:900px){.cursor,.cursor-dot{display:none}}
-
-/* ---------- progress ---------- */
 .progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--red);transform-origin:0 50%;transform:scaleX(0);z-index:120}
 
-/* ---------- header ---------- */
-header{position:fixed;inset:0 0 auto;z-index:100;transition:transform .6s var(--ease),background .4s,backdrop-filter .4s}
-header.scrolled{background:rgba(7,7,7,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line-d)}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:100;transition:transform .6s var(--ease),background .4s}
+header.scrolled{background:rgba(7,7,7,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line-d)}
 header.hide{transform:translateY(-100%)}
-nav{height:88px;display:flex;align-items:center;justify-content:space-between}
-.brand img{height:46px;width:auto}
-.navlinks{display:flex;align-items:center;gap:6px}
-.navlinks a{position:relative;color:#d8d8d8;font-size:13px;font-weight:500;padding:8px 14px;border-radius:30px;transition:color .3s}
+nav{height:84px;display:flex;align-items:center;justify-content:space-between}
+.brand img{height:44px;width:auto}
+.navlinks{display:flex;align-items:center;gap:4px}
+.navlinks a{position:relative;color:#d6d6d6;font-size:14px;padding:8px 14px;transition:color .3s}
 .navlinks a:not(.navbtn):after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:1px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
 .navlinks a:hover{color:#fff}.navlinks a:hover:after{transform:scaleX(1);transform-origin:left}
-.navlinks .navbtn{margin-left:14px;background:#fff;color:#111;font-weight:500;padding:12px 20px;font-size:12px;letter-spacing:.06em}
+.navlinks .navbtn{margin-left:14px;background:#fff;color:#111;font-weight:500;padding:12px 20px;font-size:12px;letter-spacing:.06em;border-radius:40px;transition:background .3s,color .3s}
 .navlinks .navbtn:hover{background:var(--red);color:#fff}
 .menu-btn{display:none;background:none;border:0;width:46px;height:46px;position:relative;z-index:130}
 .menu-btn i{position:absolute;left:11px;right:11px;height:2px;background:#fff;transition:transform .5s var(--ease),top .5s var(--ease)}
 .menu-btn i:first-child{top:18px}.menu-btn i:last-child{top:26px}
 .menu-open .menu-btn i:first-child{top:22px;transform:rotate(45deg)}.menu-open .menu-btn i:last-child{top:22px;transform:rotate(-45deg)}
-.mobile-menu{position:fixed;inset:0;z-index:110;background:var(--black);clip-path:circle(0% at calc(100% - 50px) 44px);transition:clip-path .8s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;visibility:hidden}
-.menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 50px) 44px);visibility:visible}
-.mobile-menu a{font:500 clamp(40px,11vw,64px)/1.08 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
-.menu-open .mobile-menu a{opacity:1;transform:none}
-.mobile-menu a:hover{color:var(--red)}
-.mobile-menu .mm-foot{margin-top:40px;color:#888;font-size:13px;line-height:1.9}
-.mobile-menu .mm-foot a{font:500 15px var(--body);letter-spacing:0;display:inline;opacity:1;transform:none;color:#ddd}
+.mobile-menu{position:fixed;inset:0;z-index:110;background:var(--black);clip-path:circle(0% at calc(100% - 50px) 42px);transition:clip-path .8s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;visibility:hidden}
+.menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 50px) 42px);visibility:visible}
+.mobile-menu>a{font:500 clamp(40px,11vw,64px)/1.1 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
+.menu-open .mobile-menu>a{opacity:1;transform:none}
+.mobile-menu>a:hover{color:var(--red)}
+.mm-foot{margin-top:36px;color:#888;font-size:14px;line-height:1.9}.mm-foot a{color:#ddd}
 
-/* ---------- hero (logo film) ---------- */
-.hero{height:100svh;min-height:560px;background:#000;color:#fff;position:relative;overflow:hidden}
-.hero-video{position:absolute;inset:0;will-change:transform}
-.hero-video video{width:100%;height:100%;object-fit:cover}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,transparent 22%,transparent 70%,rgba(7,7,7,1) 100%);pointer-events:none}
-.sound-btn{display:flex;align-items:flex-end;gap:3px;height:34px;padding:0 16px;border-radius:40px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#ddd;align-items:center}
-.sound-btn i{width:2px;height:10px;background:var(--red);border-radius:2px;transform-origin:bottom;transform:scaleY(.3);transition:transform .3s}
-.sound-btn.on i{animation:eq 1s ease-in-out infinite}.sound-btn.on i:nth-child(2){animation-delay:.2s}.sound-btn.on i:nth-child(3){animation-delay:.4s}.sound-btn.on i:nth-child(4){animation-delay:.1s}
-@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1.3)}}
-.sound-btn b{font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-left:10px}
-@media(max-aspect-ratio:1/1){.hero{height:auto;min-height:0;aspect-ratio:9/10}.hero-video video{object-fit:contain;transform:scale(1.1)}}
-/* ---------- headline ---------- */
-.headline{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:120px 0 150px}
-.ch{display:inline-block;will-change:transform}.headline h1 .ln{perspective:900px}
-#particles{position:absolute;inset:0;width:100%;height:100%}
-.hero-glow{position:absolute;width:900px;height:900px;border-radius:50%;left:-320px;bottom:-480px;background:radial-gradient(circle,rgba(196,18,29,.55),rgba(90,0,7,.25) 40%,transparent 68%);filter:blur(10px);pointer-events:none}
-.hero-glow.two{left:auto;right:-300px;top:-420px;bottom:auto;width:760px;height:760px;opacity:.5}
-.ribbon{position:absolute;left:-5%;width:110%;top:48%;height:340px;pointer-events:none;opacity:.9}
-.hero-content{position:relative;z-index:2}
-.headline h1{font-size:clamp(56px,11vw,186px);line-height:.86;font-weight:500;letter-spacing:-.06em}
-.headline h1 .ln:nth-child(3) .ch{color:transparent;-webkit-text-stroke:1.5px #fff}
-.headline h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--red)}
-.hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:46px}
-.hero-copy{color:#a9a9a9;font-size:17px;max-width:470px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-meta{position:absolute;z-index:2;bottom:30px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;color:#aaa;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+/* hero: the logo film, later sections slide over it */
+main>*:not(.hero){position:relative;z-index:2}
+.hero{position:sticky;top:0;z-index:0;height:100svh;min-height:520px;background:#000;overflow:hidden}
+.hero-media{position:absolute;inset:0;will-change:transform}
+.hero-media video{width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 22%,transparent 78%,rgba(0,0,0,.65));pointer-events:none}
+.hero-bar{position:absolute;left:0;right:0;bottom:28px;z-index:2;display:flex;justify-content:space-between;align-items:center;color:#b5b5b5;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
 .scroll-cue{display:flex;align-items:center;gap:12px}
-.scroll-cue span{width:1px;height:42px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.scroll-cue span{width:1px;height:42px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
 .scroll-cue span:after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--red);animation:cue 2.2s var(--ease) infinite}
 @keyframes cue{to{top:110%}}
-.badge{position:absolute;z-index:2;right:6%;top:24%;width:150px;height:150px}
-.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
-.badge b{position:absolute;inset:0;display:grid;place-items:center}
-.badge b:before{content:"";width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 30px 6px rgba(240,68,75,.6)}
-@keyframes spin{to{transform:rotate(360deg)}}
+.sound-btn{display:flex;align-items:center;gap:3px;height:36px;padding:0 18px;border-radius:40px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#ddd}
+.sound-btn i{width:2px;height:10px;background:var(--red);border-radius:2px;transform:scaleY(.3);transform-origin:center}
+.sound-btn.on i{animation:eq 1s ease-in-out infinite}.sound-btn.on i:nth-child(2){animation-delay:.2s}.sound-btn.on i:nth-child(3){animation-delay:.4s}.sound-btn.on i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1.4)}}
+.sound-btn b{font-weight:500;font-size:10px;letter-spacing:.2em;margin-left:10px}
 
-/* ---------- marquee ---------- */
-.marquee{background:var(--red);color:#fff;overflow:hidden;padding:22px 0;position:relative;z-index:3}
-.marquee.alt{background:var(--black);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);transform:rotate(-1.5deg) scale(1.03);margin-top:-8px}
+/* headline with pills */
+.headline{background:var(--black);color:#fff;padding:140px 0 120px}
+.big{font:500 clamp(44px,8.6vw,150px)/.98 var(--display);letter-spacing:-.055em}
+.big .ln{display:block;overflow:hidden;padding:.05em 0 .12em;margin:-.05em 0 -.12em}
+.big .in{display:block}
+.pill{display:inline-block;width:1.5em;height:.72em;border-radius:99px;overflow:hidden;vertical-align:-.01em;position:relative;margin:0 .05em;background:#1a1a1a}
+.pill video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pill.red{background:linear-gradient(120deg,#9b0d17,#f0444b 55%,#ff8a8f)}
+.pill svg{position:absolute;inset:0;width:100%;height:100%}
+.pill .flow{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-dasharray:.3 .7;animation:flow 2.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-1}}
+.h-foot{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;margin-top:80px;padding-top:36px;border-top:1px solid var(--line-d)}
+.h-foot p{font-size:clamp(16px,1.4vw,19px);max-width:540px}
+.h-actions{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;padding:20px 0}
 .mq-track{display:flex;width:max-content;will-change:transform}
-.mq-track span{display:flex;align-items:center;gap:36px;padding-right:36px;font:500 clamp(26px,3.4vw,46px)/1 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap}
-.mq-track em{font-size:1.05em;text-transform:none;font-weight:400}
-.mq-track i{font-style:normal;color:rgba(255,255,255,.5);font-size:.6em}
-.marquee.alt .mq-track span{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.55)}
+.mq-track span{display:flex;align-items:center;gap:34px;padding-right:34px;font:500 clamp(26px,3.2vw,44px)/1 var(--display);letter-spacing:-.04em;white-space:nowrap}
+.mq-track em{color:#fff;font-size:1.05em}
+.mq-track i{font-style:normal;color:rgba(255,255,255,.55);font-size:.55em}
+.marquee.alt{background:var(--black);border-block:1px solid var(--line-d)}
+.marquee.alt .mq-track span{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.5)}
 .marquee.alt .mq-track em{color:var(--red);-webkit-text-stroke:0}
 
-/* ---------- about ---------- */
-.statement{font:500 clamp(30px,4.2vw,62px)/1.1 var(--display);letter-spacing:-.045em;max-width:1180px;margin:34px 0 100px}
-.statement .sw{opacity:.14;transition:none}
-.statement em{color:var(--red)}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:start}
-.about-media{position:relative;height:620px;overflow:hidden;border-radius:6px}
-.about-media img{position:absolute;inset:-12% 0;height:124%;width:100%;object-fit:cover;filter:saturate(.75) contrast(1.05)}
-.about-media .tag{position:absolute;left:22px;bottom:22px;z-index:2;background:rgba(7,7,7,.75);backdrop-filter:blur(10px);color:#fff;padding:12px 18px;border-radius:40px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.about-copy p{font-size:16px}.about-copy p+p{margin-top:18px}
-.about-copy .lead{color:#1f1f1f;font-size:clamp(20px,1.9vw,25px);line-height:1.5;margin-bottom:28px;max-width:none}
-.dots-note{margin-top:46px;background:var(--black);color:#fff;border-radius:6px;padding:40px;position:relative;overflow:hidden}
-.dots-note strong{display:block;font:500 clamp(30px,3vw,44px)/1.02 var(--display);letter-spacing:-.05em}
-.dots-note strong em{color:var(--red)}
-.dots-note p{color:#999;font-size:14px;margin-top:18px;max-width:360px}
-.dots-note svg{position:absolute;right:-20px;top:-20px;width:200px;opacity:.5}
-.textlink{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-top:34px;padding-bottom:6px;border-bottom:1px solid var(--ink);transition:.3s}
+/* sections */
+.section{padding:150px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px}
+.head h2{margin-top:24px}
+.head .lead{max-width:400px}
+
+/* about */
+.about{background:var(--paper)}
+.lab-row{display:grid;grid-template-columns:200px 1fr;gap:40px}
+.statement{font:500 clamp(28px,3.9vw,58px)/1.12 var(--display);letter-spacing:-.04em}
+.about-grid{display:grid;grid-template-columns:200px 1fr 1fr;gap:40px;margin-top:100px;align-items:stretch}
+.about-copy{grid-column:2}
+.about-copy .lead{color:#1d1d1d;font-size:clamp(20px,1.8vw,25px);line-height:1.5;margin-bottom:26px;max-width:none}
+.about-copy p+p{margin-top:16px;font-size:16px}
+.about-copy .textlink{margin-top:34px}
+.textlink{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding-bottom:6px;border-bottom:1px solid var(--ink);transition:.3s}
 .textlink:hover{color:var(--red);border-color:var(--red);gap:20px}
+.dots-card{position:relative;min-height:470px;background:var(--black);border-radius:12px;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:36px}
+.dots-card canvas{position:absolute;inset:0;width:100%;height:100%}
+.dots-card strong{position:relative;font:500 clamp(28px,2.8vw,42px)/1.05 var(--display);letter-spacing:-.045em}
+.dots-card p{position:relative;font-size:14px;margin-top:14px;max-width:340px}
 
-/* ---------- services ---------- */
+/* services */
 .services{background:var(--stone)}
-.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px}
-.sectionhead h2{margin-top:24px}
-.sectionhead .lead{max-width:400px}
-.svc-list{border-top:1px solid var(--line)}
-.svc{position:relative;display:grid;grid-template-columns:90px 1fr 1fr 60px;align-items:center;gap:24px;padding:34px 10px;border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate;transition:color .5s var(--ease)}
-.svc:before{content:"";position:absolute;inset:0;background:var(--black);z-index:-1;transform:scaleY(0);transform-origin:bottom;transition:transform .6s var(--ease)}
-.svc:hover:before{transform:scaleY(1)}
-.svc:hover{color:#fff}
-.svc-num{font:500 14px var(--display);color:var(--red)}
-.svc h3{font-size:clamp(24px,2.6vw,40px);transition:transform .6s var(--ease)}
-.svc:hover h3{transform:translateX(14px)}
-.svc p{font-size:14px;max-width:400px;transition:color .5s}
-.svc:hover p{color:#aaa}
-.svc-arrow{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:18px;transition:.6s var(--ease)}
-.svc:hover .svc-arrow{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(45deg)}
+.svc-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:start}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc-list li{border-bottom:1px solid var(--line);transition:opacity .4s}
+.svc-row{width:100%;display:grid;grid-template-columns:46px 1fr 36px;align-items:center;gap:14px;padding:20px 0;background:none;border:0;text-align:left;color:inherit}
+.svc-row .n{font:500 13px var(--display);color:var(--red)}
+.svc-row .t{font:500 clamp(24px,2.6vw,40px)/1.05 var(--display);letter-spacing:-.04em;transition:transform .5s var(--ease)}
+.svc-row .ar{font-size:20px;transition:transform .5s var(--ease),color .3s;justify-self:end}
+.svc-list li.active .t{transform:translateX(14px)}
+.svc-list li.active .ar{transform:rotate(45deg);color:var(--red)}
+.svc-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+.svc-more>div{overflow:hidden}
+.svc-more p{padding:0 0 22px 60px;font-size:15px}
+.svc-panel{position:sticky;top:110px;background:var(--black);color:#fff;border-radius:12px;padding:42px;min-height:470px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.svc-panel .big-n{position:absolute;right:-8px;top:-34px;font:500 290px/1 var(--display);letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.16);pointer-events:none}
+.svc-panel .p-lab{position:relative;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#9a9a9a}
+.svc-panel .p-lab b{color:var(--red);font-weight:500}
+.svc-panel h3{position:relative;font-size:clamp(32px,3.2vw,48px);margin-bottom:16px}
+.svc-panel p{position:relative;color:#a8a8a8;font-size:16px;max-width:380px;margin-bottom:30px}
+.svc-panel .btn{position:relative}
+@media(min-width:901px){.svc-more{display:none}.svc-list.has-active li:not(.active){opacity:.38}}
 
-/* ---------- mindset ---------- */
-.mindset{background:var(--black);color:#fff;overflow:hidden;padding:150px 0 160px}
-.big-line{font:500 clamp(80px,15vw,260px)/.9 var(--display);letter-spacing:-.04em;white-space:nowrap;will-change:transform}
-.big-line.outline{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
-.big-line em{color:var(--red);-webkit-text-stroke:0}
-.mindset-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:90px;align-items:end}
-.mindset-grid .lead{color:#aaa}
+/* mindset */
+.mindset{background:var(--black);color:#fff;padding:160px 0 140px;text-align:center;overflow:hidden}
+.mindset .eyebrow{color:#aaa}
+.mind-text{font:500 clamp(44px,9.4vw,170px)/.94 var(--display);letter-spacing:-.06em;margin:36px 0 0}
+.bridge{display:block;width:100%;height:130px;margin:40px 0 30px}
+.bridge path{fill:none;stroke-linecap:round}
+.mind-foot{display:flex;flex-direction:column;align-items:center;gap:30px}
+.mind-foot .lead{color:#a3a3a3;max-width:600px}
 
-/* ---------- approach (horizontal) ---------- */
-.approach{background:var(--paper);overflow:hidden}
-.h-pin{position:relative}
-.h-track{display:flex;gap:28px;padding:0 max(32px,calc((100vw - var(--max))/2));width:max-content}
-.step{width:min(440px,80vw);height:480px;flex:none;border-radius:8px;padding:38px;display:flex;flex-direction:column;justify-content:space-between;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
-.step:nth-child(2){background:var(--black);color:#fff;border-color:transparent}.step:nth-child(2) p{color:#999}
-.step:nth-child(3){background:var(--red);color:#fff;border-color:transparent}.step:nth-child(3) p{color:rgba(255,255,255,.82)}.step:nth-child(3) .step-num{color:#fff}
-.step:nth-child(4){background:var(--stone)}
-.step-num{font:700 13px var(--display);letter-spacing:.14em;color:var(--red)}
-.step-big{position:absolute;right:-10px;top:-40px;font:500 260px/1 var(--display);letter-spacing:-.05em;opacity:.07}
-.step h3{font-size:clamp(34px,3vw,46px);margin-bottom:16px}
-.step p{font-size:15px;max-width:330px}
-.h-progress{height:2px;background:var(--line);margin-top:50px;position:relative}
-.h-progress i{position:absolute;inset:0;background:var(--red);transform-origin:0 50%;transform:scaleX(0)}
+/* approach: stacking cards */
+.approach{background:var(--paper)}
+.stack{margin-top:10px}
+.card{position:sticky;top:calc(110px + var(--i)*26px);min-height:430px;border-radius:16px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:34px;overflow:hidden;transform-origin:50% 0;will-change:transform}
+.card:last-child{margin-bottom:0}
+.card .st{position:relative;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.card h3{position:relative;font-size:clamp(40px,5.2vw,84px);margin-top:26px}
+.card .side{position:relative;display:flex;flex-direction:column;justify-content:flex-end}
+.card p{font-size:clamp(16px,1.4vw,19px);max-width:390px}
+.card .num{position:absolute;right:24px;bottom:-70px;font:500 360px/1 var(--display);letter-spacing:-.08em;opacity:.08;pointer-events:none}
+.c1{background:#fff;border:1px solid var(--line)}
+.c2{background:var(--black);color:#fff}.c2 p{color:#a8a8a8}.c2 .st{color:var(--red)}
+.c3{background:var(--red);color:#fff}.c3 p{color:rgba(255,255,255,.86)}
+.c4{background:#dedad2}
+.c1 .st,.c4 .st{color:var(--red)}
 
-/* ---------- why ---------- */
+/* why */
 .why{background:var(--stone)}
 .why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:start}
-.why-sticky{position:sticky;top:140px}
+.why-sticky{position:sticky;top:130px}
 .why h2{margin:24px 0}
-.why-item{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid var(--line)}
+.why-item{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:32px 0;border-bottom:1px solid var(--line);transition:padding .5s var(--ease)}
 .why-item:first-child{border-top:1px solid var(--line)}
+.why-item:hover{padding-left:14px}
 .why-item span{font:400 40px/1 var(--serif);font-style:italic;color:var(--red)}
 .why-item strong{display:block;font:500 clamp(22px,2vw,28px)/1.1 var(--display);letter-spacing:-.04em;margin-bottom:10px}
 .why-item p{font-size:15px}
 
-/* ---------- work ---------- */
+/* work */
 .work{background:var(--black);color:#fff}
-.work .sectionhead p{color:#999}
-.portfolio{display:grid;grid-template-columns:repeat(12,1fr);gap:22px}
-.project{position:relative;overflow:hidden;border-radius:6px;background:#1a1a1a;height:560px;transform-style:preserve-3d}
-.project:nth-child(1){grid-column:span 7}.project:nth-child(2){grid-column:span 5;margin-top:90px}
-.project:nth-child(3){grid-column:span 5;height:480px}.project:nth-child(4){grid-column:span 7;height:480px;margin-top:-90px}
-.project .pimg{position:absolute;inset:-10% 0;height:120%;width:100%}
-.project img{width:100%;height:100%;object-fit:cover;filter:brightness(.68) saturate(.8);transition:transform 1.2s var(--ease),filter .8s}
-.project:hover img{transform:scale(1.07);filter:brightness(.55) saturate(1)}
+.portfolio{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.project{position:relative;height:520px;border-radius:12px;overflow:hidden;background:#161616}
+.project img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.72) saturate(.85);transition:transform 1.2s var(--ease),filter .8s}
+.project:hover img{transform:scale(1.06);filter:brightness(.5) saturate(1)}
 .project:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.88),transparent 60%)}
-.project-info{position:absolute;z-index:2;left:32px;right:32px;bottom:30px}
+.project-info{position:absolute;z-index:2;left:30px;right:30px;bottom:28px}
 .project-info small{color:#ff7b81;font-size:11px;letter-spacing:.2em;text-transform:uppercase}
-.project-info h3{font-size:clamp(28px,3vw,44px);margin:12px 0 10px}
-.project-info p{color:#bbb;font-size:13px}
-.p-pill{position:absolute;z-index:2;top:24px;right:24px;width:54px;height:54px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:18px;transform:scale(0) rotate(-45deg);transition:transform .6s var(--ease)}
-.project:hover .p-pill{transform:scale(1) rotate(0)}
+.project-info h3{font-size:clamp(26px,2.8vw,40px);margin:12px 0 8px}
+.project-info p{color:#c4c4c4;font-size:13px}
+.p-pill{position:absolute;z-index:2;top:22px;right:22px;width:52px;height:52px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:18px;transform:scale(0) rotate(-45deg);transition:transform .6s var(--ease)}
+.project:hover .p-pill{transform:none}
 
-/* ---------- cta ---------- */
-.cta{background:var(--red);color:#fff;padding:150px 0;position:relative;overflow:hidden;text-align:center}
+/* cta */
+.cta{background:var(--red);color:#fff;padding:150px 0;text-align:center;overflow:hidden}
 .cta .eyebrow:before{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
-.cta h2{font-size:clamp(52px,8.4vw,140px);margin:30px auto 34px;max-width:1200px}
+.cta h2{font-size:clamp(46px,8vw,130px);letter-spacing:-.05em;line-height:.98;margin:28px auto 30px;max-width:1100px;text-wrap:balance}
 .cta h2 em{color:#111}
-.cta p{color:rgba(255,255,255,.85);max-width:520px;margin:0 auto 46px;font-size:18px}
-.cta-circle{width:190px;height:190px;border-radius:50%;background:var(--black);color:#fff;display:inline-grid;place-items:center;text-align:center;font:700 13px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;transition:background .4s,color .4s}
+.cta p{color:rgba(255,255,255,.88);max-width:520px;margin:0 auto 46px;font-size:18px}
+.cta-circle{width:180px;height:180px;border-radius:50%;background:var(--black);color:#fff;display:inline-grid;place-items:center;text-align:center;font:500 13px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;transition:background .4s,color .4s}
 .cta-circle:hover{background:#fff;color:#111}
-.cta-bg{position:absolute;inset:auto 0 -6vw;font:500 30vw/.8 var(--display);letter-spacing:-.05em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
+.cta-bg{position:absolute;inset:auto 0 -5vw;font:500 30vw/.8 var(--display);letter-spacing:-.08em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
+.cta .container{position:relative;z-index:1}
 
-/* ---------- contact ---------- */
+/* contact */
+.contact{background:var(--paper,#f4f2ee)}
 .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:100px}
 .contact h2{margin:24px 0}
 .c-list{margin-top:44px;border-top:1px solid var(--line)}
 .c-item{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);transition:padding .5s var(--ease)}
-.c-item:hover{padding-left:12px}
+a.c-item:hover{padding-left:12px}
 .c-item span{display:block;color:#999;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
-.c-item strong{font:700 clamp(16px,1.5vw,20px) var(--display);letter-spacing:-.02em;word-break:break-word}
+.c-item strong{font:500 clamp(16px,1.5vw,20px) var(--display);letter-spacing:-.02em;word-break:break-word}
 .c-item b{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.5s var(--ease);font-weight:400}
-.c-item:hover b{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(45deg)}
-.form-card{background:#fff;border-radius:8px;padding:50px;box-shadow:0 30px 80px -40px rgba(0,0,0,.25)}
+a.c-item:hover b{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(45deg)}
+.form-card{background:#fff;border-radius:12px;padding:48px;box-shadow:0 30px 80px -40px rgba(0,0,0,.25)}
 .form-card h3{font-size:30px;margin-bottom:8px}.form-card>p{font-size:14px;margin-bottom:30px}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px}
-.field{position:relative}
-.field.full{grid-column:1/-1}
+.field{position:relative}.field.full{grid-column:1/-1}
 .field input,.field textarea,.field select{width:100%;background:transparent;border:0;border-bottom:1px solid #cfcfcf;border-radius:0;padding:26px 0 12px;outline:0;color:#111;font:15px var(--body);-webkit-appearance:none;appearance:none}
 .field select{cursor:pointer;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23999' stroke-width='1.5'/%3E%3C/svg%3E") right 4px center no-repeat}
 .field label{position:absolute;left:0;top:26px;font-size:15px;color:#999;pointer-events:none;transition:.35s var(--ease)}
@@ -262,76 +257,75 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .field:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
 .field:focus-within:after{transform:scaleX(1)}
 .field textarea{min-height:110px;resize:vertical}
-.form-actions{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.form-actions{grid-column:1/-1;margin-top:8px}
 
-
-/* ---------- socials ---------- */
-.socials{display:flex;gap:12px;margin-top:26px}
-.socials a{position:relative;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;overflow:hidden;isolation:isolate;transition:border-color .4s,transform .5s var(--ease)}
+/* socials */
+.socials{display:flex;gap:12px;margin-top:28px}
+.socials a{position:relative;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;overflow:hidden;isolation:isolate;transition:border-color .4s,transform .5s var(--ease)}
 .socials a:before{content:"";position:absolute;inset:0;background:var(--red);border-radius:50%;transform:scale(0);transition:transform .5s var(--ease);z-index:-1}
 .socials a:hover{border-color:var(--red);transform:translateY(-4px) rotate(-8deg)}.socials a:hover:before{transform:scale(1)}
-.socials svg{width:20px;height:20px;fill:#fff;transition:transform .5s var(--ease)}
-.socials a:hover svg{transform:scale(1.12)}
-.mobile-menu .socials a{display:grid;opacity:1;transform:none;font-size:0}
+.socials svg{width:20px;height:20px;fill:#fff}
 .socials.light a{border-color:var(--line)}.socials.light svg{fill:var(--ink)}.socials.light a:hover svg{fill:#fff}
-/* ---------- footer ---------- */
+.mobile-menu .socials a{display:grid}
+
+/* footer */
 footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;position:relative}
-.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;padding-bottom:70px}
-.footer-brand img{height:70px;width:auto}
-.footer-brand p{color:#888;font-size:14px;max-width:320px;margin-top:22px}
-.footer-col h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;color:#666}
-.footer-col a,.footer-col span{display:block;color:#ccc;font-size:14px;margin:10px 0;transition:.3s}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:50px;padding-bottom:70px}
+.footer-brand img{height:68px;width:auto}
+.footer-brand p{color:#888;font-size:14px;max-width:330px;margin-top:22px}
+.footer-col h4{font:500 11px var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;color:#666}
+.footer-col a{display:block;color:#ccc;font-size:14px;margin:10px 0;transition:.3s}
 .footer-col a:hover{color:var(--red);transform:translateX(4px)}
-.footer-word{font:500 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);text-align:center;margin:20px 0 -2vw;user-select:none;white-space:nowrap}
-.footer-word span{display:inline-block}
+.footer-word{display:flex;justify-content:center;align-items:flex-end;font:500 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);margin:20px 0 -2vw;user-select:none;white-space:nowrap}
+.footer-word>span{display:inline-block}
 .footer-word .dot{width:.16em;margin-left:.04em}.footer-word .dot svg{width:100%;height:auto;display:block}
 .footer-bottom{border-top:1px solid #222;padding-top:24px;display:flex;justify-content:space-between;align-items:center;color:#666;font-size:11px;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:2;gap:16px}
 .to-top{background:none;border:1px solid #333;color:#ccc;width:46px;height:46px;border-radius:50%;transition:.4s}
 .to-top:hover{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-4px)}
 
-/* ---------- responsive ---------- */
+/* responsive */
 @media(max-width:1000px){
   .navlinks{display:none}.menu-btn{display:block}
-  .about-grid,.why-grid,.contact-grid,.mindset-grid{grid-template-columns:1fr;gap:50px}
-  .about-media{height:440px}
+  .about-grid,.why-grid,.contact-grid{grid-template-columns:1fr;gap:50px}
+  .lab-row{grid-template-columns:1fr;gap:24px}
+  .about-copy{grid-column:auto}
   .why-sticky{position:static}
-  .svc{grid-template-columns:50px 1fr 52px}.svc p{grid-column:2/3;grid-row:2}.svc .svc-arrow{grid-row:1/3;grid-column:3}
   .footer-top{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}
-  .badge{display:none}
+  .h-foot{grid-template-columns:1fr;gap:34px}.h-actions{justify-content:flex-start}
 }
 @media(max-width:900px){
-  .h-track{flex-direction:column;width:auto;padding:0 32px}
-  .step{width:100%;height:auto;min-height:320px;gap:40px}
-  .h-progress{display:none}
+  .svc-wrap{grid-template-columns:1fr}.svc-panel{display:none}
+  .svc-list li.active .svc-more{grid-template-rows:1fr}
+  .card{grid-template-columns:1fr;min-height:0;gap:60px;padding:32px;top:calc(88px + var(--i)*18px)}
+  .card .num{font-size:240px;bottom:-40px}
+  .portfolio{grid-template-columns:1fr}.project{height:400px}
+  .head{display:block}.head .lead{margin-top:20px}
+}
+@media(max-aspect-ratio:1/1){
+  .hero{height:74svh;min-height:420px}
+  .hero-media video{object-fit:contain;transform:scale(1.5);-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
 }
 @media(max-width:680px){
   .container{width:calc(100% - 40px)}
   .section{padding:96px 0}
-  nav{height:74px}.brand img{height:38px}
-  .headline{padding:80px 0 110px}
-  .hero-meta .scroll-cue{display:none}
-  .hero-bottom{flex-direction:column;align-items:flex-start;gap:30px;margin-top:34px}
-  .hero-copy{font-size:15px}
-  .hero-meta{font-size:8px}.hero-meta .loc{display:none}
-  .ribbon{top:58%;height:220px}
-  .sectionhead{display:block;margin-bottom:44px}.sectionhead .lead{margin-top:20px}
-  .statement{margin:26px 0 60px}
-  .svc{padding:26px 0;gap:6px 14px;grid-template-columns:38px 1fr 44px}.svc-arrow{width:44px;height:44px}
-  .reel-head{padding:96px 0 40px}
-  .reel-wrap{height:62vh}
-  .h-track{padding:0 20px}.step{padding:30px}
-  .portfolio{grid-template-columns:1fr;gap:16px}
-  .project,.project:nth-child(n){grid-column:auto;height:380px;margin:0}
-  .project-info{left:22px;right:22px;bottom:22px}
-  .cta{padding:110px 0}.cta-circle{width:150px;height:150px}
+  nav{height:72px}.brand img{height:38px}
+  .headline{padding:90px 0 90px}
+  .h-foot{margin-top:50px}
+  .hero-bar .scroll-cue,.hero-bar .loc{display:none}.hero-bar{justify-content:center}
+  .about-grid{margin-top:60px}
+  .dots-card{min-height:400px;padding:28px}
+  .mindset{padding:100px 0}
+  .bridge{height:80px}
+  .cta{padding:100px 0}.cta-circle{width:150px;height:150px}
   .form-card{padding:30px 22px}.form{grid-template-columns:1fr}
+  .field.full,.form-actions{grid-column:auto}
   .footer-bottom{flex-direction:column;align-items:flex-start}
-  .dots-note{padding:30px}
-  .intro-ui{left:18px;right:18px;bottom:20px}
+  .svc-more p{padding-left:0}
+  .svc-row{grid-template-columns:34px 1fr 30px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
-  .statement .sw{opacity:1}
+  .sw{opacity:1}
 }
 </style>
 </head>
@@ -344,191 +338,180 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
   <a class="brand" href="#home" aria-label="Bridgd home"><img src="assets/bridgd-logo-sm.png" alt="Bridgd Media Agency"></a>
   <div class="navlinks">
     <a href="#about">About</a><a href="#services">Services</a><a href="#approach">Approach</a><a href="#work">Work</a><a href="#contact">Contact</a>
-    <a class="navbtn" href="#contact" data-magnetic>Let's Talk ↗</a>
+    <a class="navbtn" href="#contact" data-magnetic>Let's talk ↗</a>
   </div>
   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
 </nav></header>
 
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#home" style="transition-delay:.15s">Home</a><a href="#about" style="transition-delay:.2s">About</a><a href="#services" style="transition-delay:.25s">Services</a><a href="#approach" style="transition-delay:.3s">Approach</a><a href="#work" style="transition-delay:.35s">Work</a><a href="#contact" style="transition-delay:.4s" class="red">Let's Talk</a>
+  <a href="#home" style="transition-delay:.15s">Home</a><a href="#about" style="transition-delay:.2s">About</a><a href="#services" style="transition-delay:.25s">Services</a><a href="#approach" style="transition-delay:.3s">Approach</a><a href="#work" style="transition-delay:.35s">Work</a><a href="#contact" style="transition-delay:.4s;color:var(--red)">Let's talk</a>
   <div class="mm-foot"><a href="mailto:bridgdmediaagency@gmail.com">bridgdmediaagency@gmail.com</a><br>Karachi, Pakistan<div class="socials"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
 </div>
 
 <main>
-<!-- ===== Hero: logo film ===== -->
+<!-- Hero: logo film -->
 <section class="hero" id="home">
-  <div class="hero-video" id="heroVideoWrap">
-    <video id="heroVideo" src="assets/logo-intro.mp4" poster="assets/intro-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
-    <div class="hero-shade"></div>
-  </div>
-  <div class="container hero-meta">
-    <span class="scroll-cue"><span></span>Scroll to explore</span>
-    <button class="sound-btn" id="heroSound" type="button" aria-label="Toggle sound"><i></i><i></i><i></i><i></i><b>Sound</b></button>
-    <span class="loc">Karachi, Pakistan · Working Everywhere</span>
+  <div class="hero-media" id="heroMedia"><video id="heroVideo" src="assets/logo-intro.mp4" poster="assets/intro-poster.jpg" autoplay muted loop playsinline preload="auto"></video></div>
+  <div class="hero-shade"></div>
+  <div class="container hero-bar" id="heroBar">
+    <span class="scroll-cue"><span></span>Scroll</span>
+    <button class="sound-btn" id="heroSound" type="button" aria-label="Toggle sound"><i></i><i></i><i></i><i></i><b>SOUND</b></button>
+    <span class="loc">Karachi, Pakistan</span>
   </div>
 </section>
 
-<!-- ===== Headline ===== -->
+<!-- Headline -->
 <section class="headline" id="headline">
-  <canvas id="particles"></canvas>
-  <div class="hero-glow"></div><div class="hero-glow two"></div>
-  <svg class="ribbon" viewBox="0 0 1600 340" preserveAspectRatio="none" aria-hidden="true">
-    <defs>
-      <linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#5a0007" stop-opacity="0"/><stop offset=".35" stop-color="#c4121d"/><stop offset=".6" stop-color="#ff8a8f"/><stop offset="1" stop-color="#f0444b" stop-opacity="0"/></linearGradient>
-      <linearGradient id="rg2" x1="0" x2="1"><stop offset="0" stop-color="#f0444b" stop-opacity="0"/><stop offset=".5" stop-color="#f0444b" stop-opacity=".5"/><stop offset="1" stop-color="#f0444b" stop-opacity="0"/></linearGradient>
-    </defs>
-    <path id="rib1" d="M0 260 C 300 260, 420 60, 760 120 S 1200 300, 1600 80" fill="none" stroke="url(#rg)" stroke-width="5" stroke-linecap="round"/>
-    <path id="rib2" d="M0 290 C 320 280, 460 110, 780 160 S 1220 320, 1600 120" fill="none" stroke="url(#rg2)" stroke-width="1.5"/>
-    <path id="rib3" d="M0 230 C 280 240, 400 30, 740 90 S 1180 270, 1600 50" fill="none" stroke="url(#rg2)" stroke-width="1"/>
-  </svg>
-  <div class="badge" aria-hidden="true">
-    <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text fill="#ddd" font-size="10.5" letter-spacing="3.6" font-family="Satoshi, sans-serif" font-weight="500"><textPath href="#circ">STRATEGY • CREATIVITY • CONNECTION • </textPath></text></svg><b></b>
-  </div>
-  <div class="container hero-content">
-    <h1 aria-label="Bridging Ideas. Building Brands.">
-      <span class="ln"><span data-chars>Bridging</span></span>
-      <span class="ln"><span><em class="serif" data-chars>ideas.</em></span></span>
-      <span class="ln"><span data-chars>Building</span></span>
-      <span class="ln"><span><span data-chars>Brands</span><span class="red">.</span></span></span>
+  <div class="container">
+    <h1 class="big" aria-label="Bridging ideas. Building brands.">
+      <span class="ln"><span class="in">Bridging <i class="pill" aria-hidden="true"><video id="pillVideo" src="assets/logo-intro.mp4" muted loop playsinline autoplay preload="metadata"></video></i> <em>ideas.</em></span></span>
+      <span class="ln"><span class="in">Building <i class="pill red" aria-hidden="true"><svg viewBox="0 0 150 72" preserveAspectRatio="none"><path class="flow" pathLength="1" d="M-5 52 C 30 52, 40 14, 75 32 S 120 64, 155 20"/></svg></i> <em>brands.</em></span></span>
     </h1>
-    <div class="hero-bottom">
-      <p class="hero-copy">We connect creativity with strategy to build brands that stand out, connect and grow. From bold ideas to meaningful brand experiences, we help businesses move forward.</p>
-      <div class="hero-actions">
-        <a class="btn btn-red" href="#contact" data-magnetic>Start a Project <span class="ar">↗</span></a>
-        <a class="btn btn-ghost" href="#services" data-magnetic>Explore Services <span class="ar">↓</span></a>
+    <div class="h-foot">
+      <p data-reveal>We connect creativity with strategy to build brands that stand out, connect and grow. From bold ideas to meaningful brand experiences, we help businesses move forward.</p>
+      <div class="h-actions" data-reveal>
+        <a class="btn btn-red" href="#contact" data-magnetic>Start a project <span class="ar">↗</span></a>
+        <a class="btn btn-ghost" href="#services" data-magnetic>Explore services <span class="ar">↓</span></a>
       </div>
     </div>
   </div>
 </section>
 
-<div class="marquee" data-mq="1"><div class="mq-track"><span>Creative Thinking <i>✳</i> <em>Strategic</em> Minds <i>✳</i> Meaningful Connections <i>✳</i> Brands That <em>Move</em> <i>✳</i></span></div></div>
+<div class="marquee" data-mq="1"><div class="mq-track"><span>Creative thinking <i>✳</i> <em>Strategic</em> minds <i>✳</i> Meaningful connections <i>✳</i> Brands that <em>move</em> <i>✳</i></span></div></div>
 
-<!-- ===== About ===== -->
-<section class="section" id="about"><div class="container">
-  <div class="eyebrow rv">Who We Are</div>
-  <p class="statement" id="statement">More than marketing. We build <em>connections</em> — every great brand starts with an idea, and we turn that idea into something people can see, feel and <em>connect</em> with.</p>
+<!-- About -->
+<section class="section about" id="about"><div class="container">
+  <div class="lab-row">
+    <div class="eyebrow" data-reveal>Who we are</div>
+    <p class="statement" id="statement" style="color:var(--ink)">More than marketing. We build <em>connections</em>. Every great brand starts with an idea, and we turn that idea into something people can see, feel and <em>connect</em> with.</p>
+  </div>
   <div class="about-grid">
-    <div class="about-media clip-rv"><img data-parallax src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=85" alt="Contemporary creative studio workspace" loading="lazy"><span class="tag">Strategy · Design · Story</span></div>
     <div class="about-copy">
-      <p class="lead rv">Bridgd Media Agency is a full-service creative and marketing agency focused on helping brands communicate, connect and grow.</p>
-      <p class="rv">We bring together strategic thinking, creative expression and digital expertise to create work with purpose. From developing brand identities and managing digital platforms to producing engaging content and executing integrated campaigns, we work alongside businesses to transform their vision into reality.</p>
-      <p class="rv">We don't believe in one-size-fits-all marketing. We believe in understanding the brand, finding the right story and building the right connection.</p>
-      <div class="dots-note rv">
-        <svg viewBox="0 0 200 200" aria-hidden="true"><g fill="#f0444b"><circle cx="40" cy="60" r="4"/><circle cx="110" cy="30" r="4"/><circle cx="160" cy="100" r="4"/><circle cx="90" cy="140" r="4"/></g><path class="dotpath" d="M40 60 L110 30 L160 100 L90 140 Z" fill="none" stroke="#f0444b" stroke-width="1"/></svg>
-        <strong>Ideas are everywhere.<br>We <em>connect</em> the dots.</strong>
-        <p>Bridgd brings strategy, design and storytelling together to create work with meaning.</p>
-      </div>
-      <a class="textlink rv" href="#approach">Discover Our Approach ↗</a>
+      <p class="lead" data-reveal>Bridgd Media Agency is a full-service creative and marketing agency focused on helping brands communicate, connect and grow.</p>
+      <p data-reveal>We bring together strategic thinking, creative expression and digital expertise to create work with purpose. From developing brand identities and managing digital platforms to producing engaging content and executing integrated campaigns, we work alongside businesses to transform their vision into reality.</p>
+      <p data-reveal>We don't believe in one-size-fits-all marketing. We believe in understanding the brand, finding the right story and building the right connection.</p>
+      <a class="textlink" href="#approach" data-reveal>Discover our approach ↗</a>
+    </div>
+    <div class="dots-card" id="dotsCard" data-reveal>
+      <canvas id="dots"></canvas>
+      <strong>Ideas are everywhere.<br>We <em>connect</em> the dots.</strong>
+      <p>Bridgd brings strategy, design and storytelling together to create work with meaning.</p>
     </div>
   </div>
 </div></section>
 
-<!-- ===== Services ===== -->
+<!-- Services -->
 <section class="section services" id="services"><div class="container">
-  <div class="sectionhead">
-    <div><div class="eyebrow rv">What We Do</div><h2 data-split>Ideas into <em class="red">action.</em></h2></div>
-    <p class="lead rv">One creative partner. A connected range of services. Everything your brand needs to make its next move.</p>
+  <div class="head">
+    <div><div class="eyebrow" data-reveal>What we do</div><h2 data-split>Ideas into <em>action.</em></h2></div>
+    <p class="lead" data-reveal>One creative partner. A connected range of services. Everything your brand needs to make its next move.</p>
   </div>
-  <div class="svc-list">
-    <a class="svc" href="#contact" data-service="Digital Marketing"><span class="svc-num">01</span><h3>Digital Marketing</h3><p>Digital strategies that grow visibility, reach the right audiences and support business goals.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Social Media Management"><span class="svc-num">02</span><h3>Social Media Management</h3><p>Strategic content, thoughtful engagement and consistent management of your social platforms.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Branding & Brand Strategy"><span class="svc-num">03</span><h3>Branding &amp; Brand Strategy</h3><p>Distinctive identities, clear positioning and cohesive brand experiences people remember.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Creative & Graphic Design"><span class="svc-num">04</span><h3>Creative &amp; Graphic Design</h3><p>Compelling visuals, creative concepts and communication designed to capture attention.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Photography & Videography"><span class="svc-num">05</span><h3>Photography &amp; Videography</h3><p>Capturing products, people and experiences through professional visual storytelling.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Film & Video Production"><span class="svc-num">06</span><h3>Film &amp; Video Production</h3><p>Producing engaging films and video content for brands, campaigns and digital platforms.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Advertising & Media Buying"><span class="svc-num">07</span><h3>Advertising &amp; Media Buying</h3><p>Targeted advertising planned around audience relevance, campaign goals and performance.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="PR & Communications"><span class="svc-num">08</span><h3>Public Relations &amp; Communications</h3><p>Building brand reputation through strategic communication, media relations and storytelling.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Event Management & Planning"><span class="svc-num">09</span><h3>Event Management &amp; Planning</h3><p>Memorable brand experiences shaped through thoughtful concepts and seamless execution.</p><span class="svc-arrow">↗</span></a>
-    <a class="svc" href="#contact" data-service="Website Development & SEO"><span class="svc-num">10</span><h3>Website Development &amp; SEO</h3><p>User-focused digital experiences designed for usability, discoverability and growth.</p><span class="svc-arrow">↗</span></a>
+  <div class="svc-wrap">
+    <ul class="svc-list" id="svcList" data-reveal>
+      <li data-title="Digital Marketing" data-service="Digital Marketing" data-desc="Digital strategies that grow visibility, reach the right audiences and support business goals."><button class="svc-row" type="button"><span class="n">01</span><span class="t">Digital Marketing</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Digital strategies that grow visibility, reach the right audiences and support business goals.</p></div></div></li>
+      <li data-title="Social Media Management" data-service="Social Media Management" data-desc="Strategic content, thoughtful engagement and consistent management of your social platforms."><button class="svc-row" type="button"><span class="n">02</span><span class="t">Social Media Management</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Strategic content, thoughtful engagement and consistent management of your social platforms.</p></div></div></li>
+      <li data-title="Branding &amp; Brand Strategy" data-service="Branding &amp; Brand Strategy" data-desc="Distinctive identities, clear positioning and cohesive brand experiences people remember."><button class="svc-row" type="button"><span class="n">03</span><span class="t">Branding &amp; Brand Strategy</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Distinctive identities, clear positioning and cohesive brand experiences people remember.</p></div></div></li>
+      <li data-title="Creative &amp; Graphic Design" data-service="Creative &amp; Graphic Design" data-desc="Compelling visuals, creative concepts and communication designed to capture attention."><button class="svc-row" type="button"><span class="n">04</span><span class="t">Creative &amp; Graphic Design</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Compelling visuals, creative concepts and communication designed to capture attention.</p></div></div></li>
+      <li data-title="Photography &amp; Videography" data-service="Photography &amp; Videography" data-desc="Capturing products, people and experiences through professional visual storytelling."><button class="svc-row" type="button"><span class="n">05</span><span class="t">Photography &amp; Videography</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Capturing products, people and experiences through professional visual storytelling.</p></div></div></li>
+      <li data-title="Film &amp; Video Production" data-service="Film &amp; Video Production" data-desc="Producing engaging films and video content for brands, campaigns and digital platforms."><button class="svc-row" type="button"><span class="n">06</span><span class="t">Film &amp; Video Production</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Producing engaging films and video content for brands, campaigns and digital platforms.</p></div></div></li>
+      <li data-title="Advertising &amp; Media Buying" data-service="Advertising &amp; Media Buying" data-desc="Targeted advertising planned around audience relevance, campaign goals and performance."><button class="svc-row" type="button"><span class="n">07</span><span class="t">Advertising &amp; Media Buying</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Targeted advertising planned around audience relevance, campaign goals and performance.</p></div></div></li>
+      <li data-title="Public Relations &amp; Communications" data-service="PR &amp; Communications" data-desc="Building brand reputation through strategic communication, media relations and storytelling."><button class="svc-row" type="button"><span class="n">08</span><span class="t">Public Relations &amp; Communications</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Building brand reputation through strategic communication, media relations and storytelling.</p></div></div></li>
+      <li data-title="Event Management &amp; Planning" data-service="Event Management &amp; Planning" data-desc="Memorable brand experiences shaped through thoughtful concepts and seamless execution."><button class="svc-row" type="button"><span class="n">09</span><span class="t">Event Management &amp; Planning</span><span class="ar">↗</span></button><div class="svc-more"><div><p>Memorable brand experiences shaped through thoughtful concepts and seamless execution.</p></div></div></li>
+      <li data-title="Website Development &amp; SEO" data-service="Website Development &amp; SEO" data-desc="User-focused digital experiences designed for usability, discoverability and growth."><button class="svc-row" type="button"><span class="n">10</span><span class="t">Website Development &amp; SEO</span><span class="ar">↗</span></button><div class="svc-more"><div><p>User-focused digital experiences designed for usability, discoverability and growth.</p></div></div></li>
+    </ul>
+    <aside class="svc-panel" id="svcPanel" data-reveal aria-live="polite">
+      <span class="big-n" id="pBig">01</span>
+      <span class="p-lab">Service <b id="pIdx">01</b> / 10</span>
+      <div><h3 id="pTitle"></h3><p id="pDesc"></p><a class="btn btn-red" id="pCta" href="#contact" data-magnetic>Start this project <span class="ar">↗</span></a></div>
+    </aside>
   </div>
 </div></section>
 
-<!-- ===== Mindset ===== -->
-<section class="mindset">
-  <div class="big-line" data-dir="-1">Make it <em>meaningful</em> · Make it move ·</div>
-  <div class="big-line outline" data-dir="1">Make it move · Make it <em>meaningful</em> ·</div>
-  <div class="container mindset-grid">
-    <div><div class="eyebrow rv" style="color:#aaa">The Bridgd Mindset</div><h2 data-split style="margin-top:24px">Different minds. <em class="red">One direction.</em></h2></div>
-    <div><p class="lead rv">We believe great marketing is not about making more noise. It's about finding the right voice, creating a clear point of view and building genuine connections.</p><a class="btn btn-red rv" style="margin-top:34px" href="#contact" data-magnetic>Let's Connect <span class="ar">↗</span></a></div>
+<!-- Mindset -->
+<section class="mindset" id="mindset"><div class="container">
+  <div class="eyebrow" data-reveal>The Bridgd mindset</div>
+  <h2 class="mind-text" id="mindText">Make it <em>meaningful.</em><br>Make it move.</h2>
+  <svg class="bridge" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="bg1" x1="0" x2="1"><stop offset="0" stop-color="#c4121d" stop-opacity="0"/><stop offset=".3" stop-color="#c4121d"/><stop offset=".65" stop-color="#ff8a8f"/><stop offset="1" stop-color="#f0444b" stop-opacity="0"/></linearGradient></defs>
+    <path id="bridgePath" d="M0 100 C 200 100, 280 20, 520 50 S 860 120, 1200 30" stroke="url(#bg1)" stroke-width="5"/>
+  </svg>
+  <div class="mind-foot">
+    <p class="lead" data-reveal>We believe great marketing is not about making more noise. It's about finding the right voice, creating a clear point of view and building genuine connections.</p>
+    <a class="btn btn-red" href="#contact" data-reveal data-magnetic>Let's connect <span class="ar">↗</span></a>
   </div>
-</section>
+</div></section>
 
-<!-- ===== Approach ===== -->
-<section class="section approach" id="approach">
-  <div class="container sectionhead">
-    <div><div class="eyebrow rv">How We Work</div><h2 data-split>Good work starts with a <em class="red">good process.</em></h2></div>
-    <p class="lead rv">A thoughtful process keeps every idea connected to a clear purpose, from the first conversation to the final delivery.</p>
+<!-- Approach -->
+<section class="section approach" id="approach"><div class="container">
+  <div class="head">
+    <div><div class="eyebrow" data-reveal>How we work</div><h2 data-split>Good work starts with a <em>good process.</em></h2></div>
+    <p class="lead" data-reveal>A thoughtful process keeps every idea connected to a clear purpose, from the first conversation to the final delivery.</p>
   </div>
-  <div class="h-pin" id="hPin">
-    <div class="h-track" id="hTrack">
-      <article class="step"><span class="step-big">01</span><span class="step-num">01 / DISCOVER</span><div><h3>Understand</h3><p>We get to know your brand, audience, objectives and the challenge behind the brief.</p></div></article>
-      <article class="step"><span class="step-big">02</span><span class="step-num">02 / STRATEGIZE</span><div><h3>Find Direction</h3><p>We shape insights into a clear direction, plan and creative strategy.</p></div></article>
-      <article class="step"><span class="step-big">03</span><span class="step-num">03 / CREATE</span><div><h3>Make It Real</h3><p>We turn strategy into ideas, visuals, content and experiences built for your brand.</p></div></article>
-      <article class="step"><span class="step-big">04</span><span class="step-num">04 / DELIVER</span><div><h3>Move Forward</h3><p>We execute, evaluate and refine the work to keep your brand moving forward.</p></div></article>
-    </div>
-    <div class="container h-progress"><i id="hBar"></i></div>
+  <div class="stack">
+    <article class="card c1" style="--i:0"><span class="num">1</span><div><span class="st">01 · Discover</span><h3>Understand</h3></div><div class="side"><p>We get to know your brand, audience, objectives and the challenge behind the brief.</p></div></article>
+    <article class="card c2" style="--i:1"><span class="num">2</span><div><span class="st">02 · Strategize</span><h3>Find direction</h3></div><div class="side"><p>We shape insights into a clear direction, plan and creative strategy.</p></div></article>
+    <article class="card c3" style="--i:2"><span class="num">3</span><div><span class="st">03 · Create</span><h3>Make it real</h3></div><div class="side"><p>We turn strategy into ideas, visuals, content and experiences built for your brand.</p></div></article>
+    <article class="card c4" style="--i:3"><span class="num">4</span><div><span class="st">04 · Deliver</span><h3>Move forward</h3></div><div class="side"><p>We execute, evaluate and refine the work to keep your brand moving forward.</p></div></article>
   </div>
-</section>
+</div></section>
 
-<!-- ===== Why ===== -->
+<!-- Why -->
 <section class="section why"><div class="container why-grid">
-  <div class="why-sticky"><div class="eyebrow rv">Why Bridgd</div><h2 data-split>The right connection makes <em class="red">all the difference.</em></h2><p class="lead rv">We bring people, ideas and possibilities together to create work that makes sense for your brand.</p></div>
+  <div class="why-sticky"><div class="eyebrow" data-reveal>Why Bridgd</div><h2 data-split>The right connection makes <em>all the difference.</em></h2><p class="lead" data-reveal>We bring people, ideas and possibilities together to create work that makes sense for your brand.</p></div>
   <div class="why-list">
-    <div class="why-item rv"><span>i.</span><div><strong>Strategy Before Execution</strong><p>Every creative decision starts with a clear understanding of your goals.</p></div></div>
-    <div class="why-item rv"><span>ii.</span><div><strong>Creativity With Purpose</strong><p>We connect fresh ideas to a meaningful message and a clear objective.</p></div></div>
-    <div class="why-item rv"><span>iii.</span><div><strong>Connected Expertise</strong><p>Creative, digital and communication capabilities working together.</p></div></div>
-    <div class="why-item rv"><span>iv.</span><div><strong>A Collaborative Approach</strong><p>We work alongside your team, with open communication at every step.</p></div></div>
-    <div class="why-item rv"><span>v.</span><div><strong>Built Around Your Brand</strong><p>Solutions shaped around your needs, audience and ambitions.</p></div></div>
+    <div class="why-item" data-reveal><span>i.</span><div><strong>Strategy before execution</strong><p>Every creative decision starts with a clear understanding of your goals.</p></div></div>
+    <div class="why-item" data-reveal><span>ii.</span><div><strong>Creativity with purpose</strong><p>We connect fresh ideas to a meaningful message and a clear objective.</p></div></div>
+    <div class="why-item" data-reveal><span>iii.</span><div><strong>Connected expertise</strong><p>Creative, digital and communication capabilities working together.</p></div></div>
+    <div class="why-item" data-reveal><span>iv.</span><div><strong>A collaborative approach</strong><p>We work alongside your team, with open communication at every step.</p></div></div>
+    <div class="why-item" data-reveal><span>v.</span><div><strong>Built around your brand</strong><p>Solutions shaped around your needs, audience and ambitions.</p></div></div>
   </div>
 </div></section>
 
 <div class="marquee alt" data-mq="-1"><div class="mq-track"><span>Branding <i>✳</i> <em>Social</em> <i>✳</i> Film <i>✳</i> Campaigns <i>✳</i> <em>Events</em> <i>✳</i> Web &amp; SEO <i>✳</i> PR <i>✳</i></span></div></div>
 
-<!-- ===== Work ===== -->
+<!-- Work -->
 <section class="section work" id="work"><div class="container">
-  <div class="sectionhead"><div><div class="eyebrow rv">Selected Work</div><h2 data-split>Ideas into <em class="red">impact.</em></h2></div><p class="lead rv">A closer look at the thinking, creativity and craft behind the work we create.</p></div>
+  <div class="head"><div><div class="eyebrow" data-reveal>Selected work</div><h2 data-split>Ideas into <em>impact.</em></h2></div><p class="lead" style="color:#a3a3a3" data-reveal>A closer look at the thinking, creativity and craft behind the work we create.</p></div>
   <div class="portfolio">
-    <article class="project clip-rv" data-cursor="view"><div class="pimg"><img src="https://images.unsplash.com/photo-1634942536790-253b4e6b4c5d?auto=format&fit=crop&w=1400&q=85" alt="Brand identity and packaging design" loading="lazy"></div><span class="p-pill">↗</span><div class="project-info"><small>01 / Brand Identity</small><h3>Building brands with a point of view.</h3><p>Identity · Positioning · Brand Systems</p></div></article>
-    <article class="project clip-rv" data-cursor="view"><div class="pimg"><img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=1000&q=85" alt="Social media creative campaign" loading="lazy"></div><span class="p-pill">↗</span><div class="project-info"><small>02 / Digital Campaigns</small><h3>Ideas made to connect.</h3><p>Social · Content · Campaigns</p></div></article>
-    <article class="project clip-rv" data-cursor="view"><div class="pimg"><img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=85" alt="Creative design workspace" loading="lazy"></div><span class="p-pill">↗</span><div class="project-info"><small>03 / Creative Design</small><h3>Visuals that say more.</h3><p>Design · Art Direction · Communication</p></div></article>
-    <article class="project clip-rv" data-cursor="view"><div class="pimg"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1400&q=85" alt="Video production camera setup" loading="lazy"></div><span class="p-pill">↗</span><div class="project-info"><small>04 / Media &amp; Experiences</small><h3>Stories worth experiencing.</h3><p>Production · Photography · Events</p></div></article>
+    <article class="project" data-reveal data-cursor="view"><img src="https://images.unsplash.com/photo-1634942536790-253b4e6b4c5d?auto=format&fit=crop&w=1400&q=85" alt="Brand identity and packaging design" loading="lazy"><span class="p-pill">↗</span><div class="project-info"><small>Brand identity</small><h3>Building brands with a point of view.</h3><p>Identity · Positioning · Brand systems</p></div></article>
+    <article class="project" data-reveal data-cursor="view"><img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=1400&q=85" alt="Social media creative campaign" loading="lazy"><span class="p-pill">↗</span><div class="project-info"><small>Digital campaigns</small><h3>Ideas made to connect.</h3><p>Social · Content · Campaigns</p></div></article>
+    <article class="project" data-reveal data-cursor="view"><img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1400&q=85" alt="Creative design workspace" loading="lazy"><span class="p-pill">↗</span><div class="project-info"><small>Creative design</small><h3>Visuals that say more.</h3><p>Design · Art direction · Communication</p></div></article>
+    <article class="project" data-reveal data-cursor="view"><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1400&q=85" alt="Video production camera setup" loading="lazy"><span class="p-pill">↗</span><div class="project-info"><small>Media &amp; experiences</small><h3>Stories worth experiencing.</h3><p>Production · Photography · Events</p></div></article>
   </div>
 </div></section>
 
-<!-- ===== CTA ===== -->
+<!-- CTA -->
 <section class="cta">
-  <div class="cta-bg" aria-hidden="true">bridgd</div>
-  <div class="container" style="position:relative;z-index:1">
-    <div class="eyebrow rv">Your Next Move Starts Here</div>
+  <div class="cta-bg" id="ctaBg" aria-hidden="true">bridgd</div>
+  <div class="container">
+    <div class="eyebrow" data-reveal>Your next move starts here</div>
     <h2 data-split>Have an idea? Let's build something <em>great.</em></h2>
-    <p class="rv">Whether you're starting a brand, refreshing your presence or planning your next campaign, let's make the right connection.</p>
+    <p data-reveal>Whether you're starting a brand, refreshing your presence or planning your next campaign, let's make the right connection.</p>
     <a class="cta-circle" href="#contact" data-magnetic>Let's work<br>together ↗</a>
   </div>
 </section>
 
-<!-- ===== Contact ===== -->
+<!-- Contact -->
 <section class="section contact" id="contact"><div class="container contact-grid">
   <div>
-    <div class="eyebrow rv">Get In Touch</div>
-    <h2 data-split>Let's start a <em class="red">conversation.</em></h2>
-    <p class="lead rv">Have a project, an idea or simply want to explore possibilities? Tell us a little about it. We'd love to hear from you.</p>
+    <div class="eyebrow" data-reveal>Get in touch</div>
+    <h2 data-split>Let's start a <em>conversation.</em></h2>
+    <p class="lead" data-reveal>Have a project, an idea or simply want to explore possibilities? Tell us a little about it. We'd love to hear from you.</p>
     <div class="c-list">
-      <a class="c-item rv" href="mailto:bridgdmediaagency@gmail.com"><div><span>Email</span><strong>bridgdmediaagency@gmail.com</strong></div><b>↗</b></a>
-      <div class="c-item rv"><div><span>Location</span><strong>Karachi, Pakistan</strong></div><b>●</b></div>
+      <a class="c-item" href="mailto:bridgdmediaagency@gmail.com" data-reveal><div><span>Email</span><strong>bridgdmediaagency@gmail.com</strong></div><b>↗</b></a>
+      <div class="c-item" data-reveal><div><span>Location</span><strong>Karachi, Pakistan</strong></div><b>●</b></div>
     </div>
-    <div class="rv"><div class="socials light"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
+    <div data-reveal><div class="socials light"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
   </div>
-  <div class="form-card rv">
+  <div class="form-card" data-reveal>
     <h3>Tell us about your project</h3><p>Fill this in and it opens a ready-to-send email to our team.</p>
     <form class="form" id="contactForm" novalidate>
-      <div class="field"><input id="name" name="name" required placeholder=" "><label for="name">Your Name *</label></div>
-      <div class="field"><input id="email" name="email" type="email" required placeholder=" "><label for="email">Email Address *</label></div>
-      <div class="field"><input id="company" name="company" placeholder=" "><label for="company">Company / Brand</label></div>
+      <div class="field"><input id="name" name="name" required placeholder=" " autocomplete="name"><label for="name">Your name *</label></div>
+      <div class="field"><input id="email" name="email" type="email" required placeholder=" " autocomplete="email"><label for="email">Email address *</label></div>
+      <div class="field"><input id="company" name="company" placeholder=" "><label for="company">Company / brand</label></div>
       <div class="field sel"><select id="service" name="service"><option value="">Choose a service</option><option>Digital Marketing</option><option>Social Media Management</option><option>Branding &amp; Brand Strategy</option><option>Creative &amp; Graphic Design</option><option>Photography &amp; Videography</option><option>Film &amp; Video Production</option><option>Advertising &amp; Media Buying</option><option>PR &amp; Communications</option><option>Event Management &amp; Planning</option><option>Website Development &amp; SEO</option></select><label for="service">Service</label></div>
       <div class="field full"><textarea id="message" name="message" required placeholder=" "></textarea><label for="message">Tell us about your project *</label></div>
-      <div class="form-actions">
-        <button class="btn btn-red" type="submit" data-magnetic>Send via Email <span class="ar">↗</span></button>
-      </div>
+      <div class="form-actions"><button class="btn btn-red" type="submit" data-magnetic>Send inquiry <span class="ar">↗</span></button></div>
     </form>
   </div>
 </div></section>
@@ -538,16 +521,13 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand"><img src="assets/bridgd-logo-sm.png" alt="Bridgd Media Agency"><p>Bridging ideas. Building brands. Connecting creativity, strategy and communication to help brands move forward.</p><div class="socials"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
-      <div class="footer-col"><h4>Explore</h4><a href="#about">About Us</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a href="#work">Our Work</a></div>
-      <div class="footer-col"><h4>Contact</h4><a href="mailto:bridgdmediaagency@gmail.com">Email Us</a></div>
-      <div class="footer-col"><h4>Follow</h4><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
-      
+      <div class="footer-col"><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#approach">Our approach</a><a href="#work">Our work</a><a href="#contact">Contact</a></div>
+      <div class="footer-col"><h4>Connect</h4><a href="mailto:bridgdmediaagency@gmail.com">Email us</a><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
-    <div class="footer-word" aria-hidden="true"><span>b</span><span>r</span><span>i</span><span>d</span><span>g</span><span>d</span><span class="dot"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#f0444b"/></svg></span></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> Bridgd Media Agency. All Rights Reserved.</span><span>Bridging Ideas. Building Brands.</span><button class="to-top" id="toTop" aria-label="Back to top">↑</button></div>
+    <div class="footer-word" id="footWord" aria-hidden="true"><span>b</span><span>r</span><span>i</span><span>d</span><span>g</span><span>d</span><span class="dot"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#f0444b"/></svg></span></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Bridgd Media Agency. All rights reserved.</span><span>Bridging ideas. Building brands.</span><button class="to-top" id="toTop" aria-label="Back to top">↑</button></div>
   </div>
 </footer>
-
 
 <script src="assets/js/gsap.min.js"></script>
 <script src="assets/js/ScrollTrigger.min.js"></script>
@@ -555,179 +535,168 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 <script>
 (function(){
 const EMAIL='bridgdmediaagency@gmail.com';
-const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
-const finePointer=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-document.getElementById('year').textContent=new Date().getFullYear();
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const anim=hasGsap&&!reduce;
+if(!anim)document.documentElement.classList.remove('js');
+$('#year').textContent=new Date().getFullYear();
 
-/* ---------- smooth scroll ---------- */
+/* smooth scroll */
 let lenis=null;
-if(hasGsap){gsap.registerPlugin(ScrollTrigger)}
+if(hasGsap)gsap.registerPlugin(ScrollTrigger);
 if(!reduce&&typeof Lenis!=='undefined'){
   lenis=new Lenis({duration:1.15,smoothWheel:true});
   if(hasGsap){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
   else{const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
 }
-function scrollToTarget(target){if(lenis){lenis.scrollTo(target,{offset:-70,duration:1.4})}else{const el=typeof target==='string'?document.querySelector(target):target;(el||document.body).scrollIntoView({behavior:reduce?'auto':'smooth'})}}
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();closeMenu();scrollToTarget(id==='#home'?0:t)}));
-document.getElementById('toTop').addEventListener('click',()=>scrollToTarget(0));
+function goTo(t){if(lenis)lenis.scrollTo(t,{offset:-70,duration:1.4});else{const el=typeof t==='string'?$(t):t;(el||document.body).scrollIntoView({behavior:reduce?'auto':'smooth'})}}
+function closeMenu(){document.body.classList.remove('menu-open');$('#menuBtn').setAttribute('aria-expanded','false');if(lenis)lenis.start()}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=$(id);if(!t)return;e.preventDefault();closeMenu();if(id==='#home'){goTo(0)}else goTo(t)}));
+$('#toTop').addEventListener('click',()=>goTo(0));
+$('#menuBtn').addEventListener('click',()=>{const open=document.body.classList.toggle('menu-open');$('#menuBtn').setAttribute('aria-expanded',String(open));$('#header').classList.remove('hide');if(lenis)open?lenis.stop():lenis.start()});
 
-/* ---------- split text helpers ---------- */
-function splitWords(el,cls){
-  const walk=node=>{[...node.childNodes].forEach(n=>{
-    if(n.nodeType===3){const frag=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(part=>{if(!part)return;if(/^\s+$/.test(part)){frag.appendChild(document.createTextNode(part));return}const o=document.createElement('span');o.className=cls||'w';const i=document.createElement('span');i.textContent=part;o.appendChild(i);frag.appendChild(o)});n.replaceWith(frag)}
-    else if(n.nodeType===1)walk(n)})};
-  walk(el);
-}
-
-/* ---------- hero film + headline ---------- */
-const hv=document.getElementById('heroVideo'),hs=document.getElementById('heroSound');
-{const p=hv.play();if(p&&p.catch)p.catch(()=>{})}
-hs.addEventListener('click',()=>{hv.muted=!hv.muted;hs.classList.toggle('on',!hv.muted);if(!hv.muted){hv.currentTime=0;const p=hv.play();if(p&&p.catch)p.catch(()=>{})}});
-new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const p=hv.play();if(p&&p.catch)p.catch(()=>{})}else hv.pause()})},{threshold:.05}).observe(hv);
-function splitChars(el){const t=el.textContent;el.textContent='';[...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;el.appendChild(s)})}
-if(hasGsap&&!reduce){
-  // logo film: gentle zoom-out & fade as you scroll past
-  gsap.fromTo('#heroVideoWrap',{scale:1.08},{scale:1,duration:2.4,ease:'expo.out'});
-  gsap.to('#heroVideoWrap',{scale:.86,opacity:.25,yPercent:18,borderRadius:28,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.from('#header nav,.hero-meta',{opacity:0,y:-20,duration:1.4,delay:.4,ease:'expo.out'});
-  // headline: characters rise in with a twist
-  document.querySelectorAll('[data-chars]').forEach(splitChars);
-  const hl=gsap.timeline({scrollTrigger:{trigger:'.headline',start:'top 70%'}});
-  hl.from('.headline h1 .ch',{yPercent:120,rotateX:-80,opacity:0,transformOrigin:'50% 100%',duration:1.3,ease:'expo.out',stagger:.025})
-    .from('.hero-copy,.hero-actions .btn',{opacity:0,y:30,duration:1.2,stagger:.1,ease:'expo.out'},'-=0.9')
-    .from('.badge',{opacity:0,scale:.6,duration:1.2,ease:'back.out(2)'},'-=1');
-  ['#rib1','#rib2','#rib3'].forEach((id,i)=>{const p=document.querySelector(id);const L=p.getTotalLength();gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.headline',start:'top 80%',end:'bottom 40%',scrub:1+i*.3}})});
-  gsap.to('.ribbon path',{attr:{transform:'translate(0,14)'},duration:3.5,yoyo:true,repeat:-1,ease:'sine.inOut',stagger:.4});
-  gsap.to('.headline h1',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.headline',start:'top bottom',end:'bottom top',scrub:true}});
-  // char hover wiggle
-  document.querySelectorAll('.headline h1 .ch').forEach(c=>c.addEventListener('mouseenter',()=>gsap.fromTo(c,{y:0},{y:-18,color:'#f0444b',duration:.25,yoyo:true,repeat:1,ease:'power2.out',onComplete:()=>gsap.set(c,{clearProps:'color'})})));
-}
-
-/* ---------- particles (embers like the logo film) ---------- */
-(function(){
-  const c=document.getElementById('particles');if(!c)return;const ctx=c.getContext('2d');
-  let W,H,dpr=Math.min(window.devicePixelRatio||1,2),pts=[],mouse={x:-999,y:-999},run=true;
-  function size(){W=c.offsetWidth;H=c.offsetHeight;c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
-    const n=Math.round(Math.min(130,W*H/12000));pts=Array.from({length:n},()=>mk(true))}
-  function mk(any){return{x:Math.random()*W,y:any?Math.random()*H:H+10,r:Math.random()*1.8+.3,vy:-(Math.random()*.35+.08),vx:(Math.random()-.5)*.15,a:Math.random()*.7+.15,red:Math.random()<.7,tw:Math.random()*6.28}}
-  size();addEventListener('resize',size);
-  c.parentElement.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top});
-  c.parentElement.addEventListener('mouseleave',()=>{mouse.x=mouse.y=-999});
-  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(draw)}).observe(c);
-  function draw(){
-    if(!run)return;ctx.clearRect(0,0,W,H);
-    for(const p of pts){
-      p.tw+=.03;p.x+=p.vx;p.y+=p.vy;
-      const dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);
-      if(d<140){p.x+=dx/d*1.6;p.y+=dy/d*1.6}
-      if(p.y<-10||p.x<-10||p.x>W+10)Object.assign(p,mk(false));
-      const al=p.a*(.6+.4*Math.sin(p.tw));
-      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);
-      ctx.fillStyle=p.red?`rgba(240,68,75,${al})`:`rgba(255,235,230,${al*.7})`;
-      ctx.shadowBlur=p.r>1.4?10:0;ctx.shadowColor='rgba(240,68,75,.9)';ctx.fill();
-    }
-    if(!reduce)requestAnimationFrame(draw);
-  }
-  requestAnimationFrame(draw);
-})();
-
-/* ---------- header behaviour + progress ---------- */
-const header=document.getElementById('header'),prog=document.getElementById('progress');
-let lastY=0;
+/* header + progress */
+const header=$('#header'),prog=$('#progress');let lastY=0;
 function onScroll(y){
   header.classList.toggle('scrolled',y>40);
-  if(!document.body.classList.contains('menu-open'))header.classList.toggle('hide',y>lastY&&y>500);
-  lastY=y;
-  const max=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${max>0?y/max:0})`;
+  if(!document.body.classList.contains('menu-open'))header.classList.toggle('hide',y>lastY&&y>600);
+  lastY=y;const max=document.documentElement.scrollHeight-innerHeight;prog.style.transform='scaleX('+(max>0?y/max:0)+')';
 }
 if(lenis)lenis.on('scroll',e=>onScroll(e.scroll));else addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
 
-/* ---------- mobile menu ---------- */
-const menuBtn=document.getElementById('menuBtn');
-function closeMenu(){document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');if(lenis)lenis.start()}
-menuBtn.addEventListener('click',()=>{const open=document.body.classList.toggle('menu-open');menuBtn.setAttribute('aria-expanded',String(open));header.classList.remove('hide');if(lenis){open?lenis.stop():lenis.start()}});
-
-/* ---------- cursor ---------- */
-if(finePointer&&!reduce){
-  const cur=document.getElementById('cursor'),dot=document.getElementById('cursorDot');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
-  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px) translate(-50%,-50%)`});
-  (function loop(){cx+=(mx-cx)*.16;cy+=(my-cy)*.16;cur.style.transform=`translate(${cx}px,${cy}px) translate(-50%,-50%)`;requestAnimationFrame(loop)})();
-  document.querySelectorAll('a,button,input,textarea,select').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('hover'));el.addEventListener('mouseleave',()=>cur.classList.remove('hover'))});
-  document.querySelectorAll('[data-cursor="view"]').forEach(el=>{el.addEventListener('mouseenter',()=>{cur.classList.add('view');cur.textContent='View'});el.addEventListener('mouseleave',()=>{cur.classList.remove('view');cur.textContent=''})});
-  /* magnetic */
-  document.querySelectorAll('[data-magnetic]').forEach(el=>{
-    el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();const x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;el.style.transform=`translate(${x*.25}px,${y*.35}px)`});
-    el.addEventListener('mouseleave',()=>{el.style.transition='transform .6s cubic-bezier(.22,1,.36,1),color .5s';el.style.transform='';setTimeout(()=>el.style.transition='',600)});
-  });
-  /* tilt */
-  document.querySelectorAll('.project').forEach(el=>{
-    el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(1000px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
-    el.addEventListener('mouseleave',()=>{el.style.transition='transform .8s cubic-bezier(.22,1,.36,1)';el.style.transform='';setTimeout(()=>el.style.transition='',800)});
-  });
+/* helpers */
+function splitWords(el,cls){
+  (function walk(node){[...node.childNodes].forEach(n=>{
+    if(n.nodeType===3){const f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(p=>{if(!p)return;if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(p));return}const o=document.createElement('span');o.className=cls;const i=document.createElement('span');i.textContent=p;o.appendChild(i);f.appendChild(o)});n.replaceWith(f)}
+    else if(n.nodeType===1)walk(n)})})(el);
 }
+const play=v=>{const p=v.play();if(p&&p.catch)p.catch(()=>{})};
 
-/* ---------- nav scramble on hover ---------- */
-if(!reduce)document.querySelectorAll('.navlinks a:not(.navbtn),.footer-col a').forEach(a=>{const orig=a.textContent,chars='ABCDEFGHIJKLMNOPQRSTUVWXYZ';let t;a.addEventListener('mouseenter',()=>{let i=0;clearInterval(t);t=setInterval(()=>{a.textContent=orig.split('').map((c,k)=>k<i||c===' '?c:chars[Math.random()*26|0]).join('');if(++i>orig.length){clearInterval(t);a.textContent=orig}},28)})});
+/* hero film */
+const hv=$('#heroVideo'),hs=$('#heroSound');play(hv);
+hs.addEventListener('click',()=>{hv.muted=!hv.muted;hs.classList.toggle('on',!hv.muted);if(!hv.muted){hv.currentTime=0;play(hv)}});
+/* pill video: loops the moment the logo is formed */
+const pv=$('#pillVideo');
+if(pv){pv.addEventListener('loadedmetadata',()=>{pv.currentTime=5.4});pv.addEventListener('timeupdate',()=>{if(pv.currentTime>9.4)pv.currentTime=5.4});play(pv)}
 
-/* ---------- marquees (scroll-velocity aware) ---------- */
-document.querySelectorAll('.marquee').forEach(m=>{
-  const track=m.querySelector('.mq-track');const unit=track.innerHTML;track.innerHTML=unit.repeat(6);
+/* menu text + marquees */
+$$('.marquee').forEach(m=>{
+  const track=$('.mq-track',m);const unit=track.innerHTML;track.innerHTML=unit.repeat(6);
   const dir=+m.dataset.mq||1;let x=0,boost=0;const w=()=>track.scrollWidth/6;
   if(lenis)lenis.on('scroll',e=>{boost=Math.min(Math.abs(e.velocity)*.25,8)});
-  (function loop(){if(!reduce){x-=(0.6+boost)*dir;boost*=.92;const ww=w();if(x<=-ww)x+=ww;if(x>0)x-=ww;track.style.transform=`translateX(${x}px)`}requestAnimationFrame(loop)})();
+  (function loop(){if(!reduce){x-=(.6+boost)*dir;boost*=.92;const ww=w();if(x<=-ww)x+=ww;if(x>0)x-=ww;track.style.transform='translateX('+x+'px)'}requestAnimationFrame(loop)})();
 });
 
-/* ---------- scroll animations ---------- */
-if(hasGsap&&!reduce){
-  // heading word reveals
-  document.querySelectorAll('[data-split]').forEach(h=>{splitWords(h,'w');gsap.from(h.querySelectorAll('.w>span'),{yPercent:110,duration:1.2,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:h,start:'top 85%'}})});
-  // generic reveals
-  gsap.utils.toArray('.rv').forEach(el=>gsap.from(el,{y:50,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
-  // clip reveals
-  gsap.utils.toArray('.clip-rv').forEach(el=>gsap.from(el,{clipPath:'inset(100% 0% 0% 0%)',duration:1.5,ease:'expo.inOut',scrollTrigger:{trigger:el,start:'top 85%'}}));
-  // image parallax
-  gsap.utils.toArray('[data-parallax],.project .pimg').forEach(img=>gsap.fromTo(img,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:img.parentElement,start:'top bottom',end:'bottom top',scrub:true}}));
-  // statement fill
-  const st=document.getElementById('statement');splitWords(st,'sw-wrap');
-  const sws=st.querySelectorAll('.sw-wrap>span');sws.forEach(s=>s.classList.add('sw'));
-  gsap.to(sws,{opacity:1,stagger:.05,ease:'none',scrollTrigger:{trigger:st,start:'top 80%',end:'bottom 45%',scrub:true}});
-  // dots path
-  const dp=document.querySelector('.dotpath');if(dp){const L=dp.getTotalLength();gsap.fromTo(dp,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2,ease:'power2.inOut',scrollTrigger:{trigger:dp,start:'top 85%'}})}
-  // services stagger
-  gsap.from('.svc',{y:40,opacity:0,duration:1,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.svc-list',start:'top 80%'}});
-  // why items
-  // big lines
-  gsap.utils.toArray('.big-line').forEach(l=>gsap.fromTo(l,{xPercent:+l.dataset.dir>0?-25:0},{xPercent:+l.dataset.dir>0?0:-25,ease:'none',scrollTrigger:{trigger:'.mindset',start:'top bottom',end:'bottom top',scrub:true}}));
-  // cta bg + footer word
-  gsap.fromTo('.cta-bg',{xPercent:10},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.cta',start:'top bottom',end:'bottom top',scrub:true}});
-  gsap.from('.footer-word span',{yPercent:100,opacity:0,duration:1.2,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.footer-word',start:'top 95%'}});
-
-  const mm=gsap.matchMedia();
-  // horizontal approach
-  mm.add('(min-width:901px)',()=>{
-    const track=document.getElementById('hTrack');
-    const dist=()=>track.scrollWidth-innerWidth;
-    gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#hPin',start:'center center',end:()=>'+='+dist(),scrub:1,pin:true,invalidateOnRefresh:true,onUpdate:s=>gsap.set('#hBar',{scaleX:s.progress})}});
+/* cursor + magnetic */
+if(fine&&!reduce){
+  const cur=$('#cursor'),dot=$('#cursorDot');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform='translate('+mx+'px,'+my+'px) translate(-50%,-50%)'});
+  (function loop(){cx+=(mx-cx)*.16;cy+=(my-cy)*.16;cur.style.transform='translate('+cx+'px,'+cy+'px) translate(-50%,-50%)';requestAnimationFrame(loop)})();
+  $$('a,button,input,textarea,select').forEach(el=>{el.addEventListener('mouseenter',()=>cur.classList.add('hover'));el.addEventListener('mouseleave',()=>cur.classList.remove('hover'))});
+  $$('[data-cursor="view"]').forEach(el=>{el.addEventListener('mouseenter',()=>{cur.classList.add('view');cur.textContent='View'});el.addEventListener('mouseleave',()=>{cur.classList.remove('view');cur.textContent=''})});
+  $$('[data-magnetic]').forEach(el=>{
+    el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect();el.style.transform='translate('+(e.clientX-r.left-r.width/2)*.22+'px,'+(e.clientY-r.top-r.height/2)*.3+'px)'});
+    el.addEventListener('mouseleave',()=>{el.style.transition='transform .6s cubic-bezier(.22,1,.36,1),color .5s';el.style.transform='';setTimeout(()=>el.style.transition='',600)});
   });
-  mm.add('(max-width:900px)',()=>{gsap.utils.toArray('.step').forEach(s=>gsap.from(s,{y:60,opacity:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:s,start:'top 88%'}}))});
+}
+
+/* services: interactive list + panel */
+(function(){
+  const list=$('#svcList'),items=$$('li',list),pT=$('#pTitle'),pD=$('#pDesc'),pI=$('#pIdx'),pB=$('#pBig'),pC=$('#pCta');
+  const pad=n=>String(n+1).padStart(2,'0');
+  function setActive(i,first){
+    items.forEach((li,k)=>li.classList.toggle('active',k===i));list.classList.add('has-active');
+    const li=items[i];pT.innerHTML=li.dataset.title;pD.textContent=li.dataset.desc;pI.textContent=pB.textContent=pad(i);pC.dataset.service=li.dataset.service;
+    if(anim&&!first)gsap.fromTo([pT,pD],{y:18,opacity:0},{y:0,opacity:1,duration:.6,ease:'expo.out',stagger:.07,overwrite:true});
+  }
+  items.forEach((li,i)=>{
+    const b=$('.svc-row',li);
+    if(fine)li.addEventListener('mouseenter',()=>{if(innerWidth>900)setActive(i)});
+    b.addEventListener('focus',()=>{if(innerWidth>900)setActive(i)});
+    b.addEventListener('click',()=>{if(innerWidth<=900&&li.classList.contains('active')){li.classList.remove('active')}else setActive(i)});
+  });
+  pC.addEventListener('click',()=>{const sel=$('#service');const t=document.createElement('textarea');t.innerHTML=pC.dataset.service||'';[...sel.options].forEach(o=>{if(o.text===t.value)sel.value=o.value||o.text})});
+  setActive(0,true);
+})();
+
+/* dots that connect */
+(function(){
+  const c=$('#dots');if(!c)return;const ctx=c.getContext('2d');
+  let W,H,dpr=Math.min(devicePixelRatio||1,2),pts=[],m={x:0,y:0,real:false},run=false,t=0;
+  function size(){const r=c.parentElement.getBoundingClientRect();W=r.width;H=r.height;c.width=W*dpr;c.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    pts=Array.from({length:Math.round(W*H/6500)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.5+.7}))}
+  size();addEventListener('resize',size);
+  c.parentElement.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top;m.real=true});
+  c.parentElement.addEventListener('mouseleave',()=>m.real=false);
+  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(draw)}).observe(c);
+  function draw(){
+    if(!run)return;t+=.016;ctx.clearRect(0,0,W,H);
+    if(!m.real){m.x=W*(.5+.34*Math.sin(t*.55));m.y=H*(.42+.28*Math.sin(t*.8))}
+    for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+    for(let i=0;i<pts.length;i++){const a=pts[i];
+      for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<95){ctx.strokeStyle='rgba(255,255,255,'+(1-d/95)*.2+')';ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke()}}
+      const d=Math.hypot(a.x-m.x,a.y-m.y);if(d<170){ctx.strokeStyle='rgba(240,68,75,'+(1-d/170)*.9+')';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(m.x,m.y);ctx.stroke()}
+      ctx.fillStyle='rgba(255,255,255,.75)';ctx.beginPath();ctx.arc(a.x,a.y,a.r,0,6.283);ctx.fill();
+    }
+    ctx.fillStyle='#f0444b';ctx.shadowBlur=18;ctx.shadowColor='#f0444b';ctx.beginPath();ctx.arc(m.x,m.y,4.5,0,6.283);ctx.fill();ctx.shadowBlur=0;
+    if(!reduce)requestAnimationFrame(draw);
+  }
+})();
+
+/* scroll animations */
+if(anim){
+  // hero: film settles, then sections slide over it
+  gsap.from('#header nav,#heroBar',{opacity:0,y:-18,duration:1.4,delay:.5,ease:'expo.out'});
+  gsap.to('#heroMedia',{scale:1.12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'+=100%',scrub:true}});
+  gsap.to('#heroBar',{opacity:0,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'+=40%',scrub:true}});
+  ScrollTrigger.create({trigger:'#headline',start:'top top',onEnter:()=>hv.pause(),onLeaveBack:()=>play(hv)});
+
+  // headline: lines rise, pills grow
+  gsap.timeline({scrollTrigger:{trigger:'.big',start:'top 80%'}})
+    .from('.big .in',{yPercent:110,duration:1.3,ease:'expo.out',stagger:.14})
+    .fromTo('.pill',{width:0},{width:'1.5em',duration:1.3,ease:'expo.out',stagger:.18},'-=1');
+
+  // generic reveals (batched so neighbours stagger)
+  ScrollTrigger.batch('[data-reveal]',{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:1.1,ease:'expo.out',stagger:.09})});
+
+  // headings: words rise from a mask
+  $$('[data-split]').forEach(h=>{splitWords(h,'w');gsap.from($$('.w>span',h),{yPercent:110,duration:1.2,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:h,start:'top 88%'}})});
+
+  // statements fill word by word with scroll
+  [['#statement','top 80%','bottom 50%'],['#mindText','top 85%','bottom 55%']].forEach(([sel,s,e])=>{
+    const el=$(sel);splitWords(el,'sww');const ws=$$('.sww>span',el);ws.forEach(w=>w.classList.add('sw'));
+    gsap.to(ws,{opacity:1,stagger:.06,ease:'none',scrollTrigger:{trigger:el,start:s,end:e,scrub:true}});
+  });
+
+  // bridge line draws across the mindset section
+  const bp=$('#bridgePath'),L=bp.getTotalLength();
+  gsap.fromTo(bp,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.bridge',start:'top 90%',end:'bottom 55%',scrub:true}});
+
+  // process cards stack and settle back
+  const cards=$$('.card');
+  cards.forEach((c,i)=>{const n=cards[i+1];if(!n)return;
+    gsap.to(c,{scale:.94,filter:'brightness(.82)',ease:'none',scrollTrigger:{trigger:n,start:'top 85%',end:'top '+(110+(i+1)*26)+'px',scrub:true}})});
+
+  // big words
+  gsap.fromTo('#ctaBg',{xPercent:10},{xPercent:-20,ease:'none',scrollTrigger:{trigger:'.cta',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.from($$('#footWord>span'),{yPercent:100,opacity:0,duration:1.2,ease:'expo.out',stagger:.07,scrollTrigger:{trigger:'#footWord',start:'top 95%'}});
+
   addEventListener('load',()=>ScrollTrigger.refresh());
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>ScrollTrigger.refresh());
 }else{
-  document.querySelectorAll('.statement .sw').forEach(s=>s.style.opacity=1);
+  $$('.sw').forEach(s=>s.style.opacity=1);
 }
 
-
-/* ---------- service rows prefill the form ---------- */
-document.querySelectorAll('.svc').forEach(s=>s.addEventListener('click',()=>{const sel=document.getElementById('service');[...sel.options].forEach(o=>{if(o.text===s.dataset.service)sel.value=o.value||o.text})}));
-
-/* ---------- contact form ---------- */
-const form=document.getElementById('contactForm');
-function collect(){
-  const d=new FormData(form);
-  for(const id of ['name','email','message']){const el=document.getElementById(id);if(!el.value.trim()||(id==='email'&&!el.checkValidity())){el.focus();el.parentElement.animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:350});return null}}
-  return `Name: ${d.get('name')}\nEmail: ${d.get('email')}\nCompany: ${d.get('company')||'Not provided'}\nService: ${d.get('service')||'Not specified'}\n\nProject:\n${d.get('message')}`;
-}
-form.addEventListener('submit',e=>{e.preventDefault();const body=collect();if(!body)return;location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Project Inquiry — Bridgd Media Agency')}&body=${encodeURIComponent(body)}`});
+/* contact form */
+const form=$('#contactForm');
+form.addEventListener('submit',e=>{
+  e.preventDefault();const d=new FormData(form);
+  for(const id of ['name','email','message']){const el=document.getElementById(id);if(!el.value.trim()||(id==='email'&&!el.checkValidity())){el.focus();el.parentElement.animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:350});return}}
+  const body='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nCompany: '+(d.get('company')||'Not provided')+'\nService: '+(d.get('service')||'Not specified')+'\n\nProject:\n'+d.get('message');
+  location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent('Project Inquiry — Bridgd Media Agency')+'&body='+encodeURIComponent(body);
+});
 })();
 </script>
 </body>
