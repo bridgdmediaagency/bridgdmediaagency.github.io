@@ -2,7 +2,7 @@
 
 Bridging Ideas. Building Brands.
 
-Live: https://bridgdmediaagency.github.io/bridgd-website/
+Live: https://bridgdmediaagency.github.io
 
 A one-page, fully animated agency website: logo-film hero, smooth scrolling, scroll-driven and ambient animations, service panel, stacking process cards, work grid, contact form (opens an email to the agency).
 
