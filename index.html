@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bridgd Media Agency — Bridging Ideas. Building Brands.</title>
-<meta name="claude:search" content="A dark, animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with a logo film intro, then shows the services, a showreel, the working process, selected work and a contact form. Black and red agency look with smooth scroll animations.">
+<meta name="claude:search" content="A dark, animated one-page website for Bridgd Media Agency, a creative and marketing agency. It opens with the animated logo film as the hero, then shows the services, the working process, selected work and a contact form. Black and red agency look with smooth scroll animations.">
 <meta name="description" content="Bridgd Media Agency — a Karachi-based creative & marketing agency bridging ideas and building brands through strategy, creativity and meaningful connections.">
 <meta name="theme-color" content="#070707">
 <meta property="og:title" content="Bridgd Media Agency — Bridging Ideas. Building Brands.">
@@ -12,12 +12,14 @@
 <meta property="og:image" content="assets/intro-poster.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
   --red:#f0444b;--red2:#c4121d;--deep:#5a0007;--black:#070707;--ink:#121212;--paper:#f4f2ee;--stone:#e8e5df;
   --muted:#7a7a7a;--line:rgba(18,18,18,.12);--line-d:rgba(255,255,255,.1);
-  --display:"Manrope",sans-serif;--body:"DM Sans",sans-serif;--serif:"Instrument Serif",serif;
+  --display:"Clash Display","Manrope",system-ui,sans-serif;--body:"Satoshi","DM Sans",system-ui,sans-serif;--serif:"Instrument Serif",serif;
   --max:1320px;--ease:cubic-bezier(.22,1,.36,1)
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -33,7 +35,7 @@ button{font:inherit;cursor:pointer}
 .dark{background:var(--black);color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:700}
 .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(240,68,75,.18)}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.055em;line-height:.95;font-weight:800}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.035em;line-height:.95;font-weight:600}
 h2{font-size:clamp(44px,6.4vw,96px)}
 h3{font-size:26px;letter-spacing:-.04em}
 em,.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
@@ -57,17 +59,6 @@ p{color:var(--muted)}
 .btn-ghost{border-color:rgba(255,255,255,.28);color:#fff}.btn-ghost:before{background:#fff}.btn-ghost:hover{color:#111}
 .btn-dark{background:#111;color:#fff}.btn-dark:before{background:var(--red)}
 
-/* ---------- intro ---------- */
-#intro{position:fixed;inset:0;z-index:1000;background:#000;display:grid;place-items:center}
-#intro video{width:100%;height:100%;object-fit:cover}
-#intro .curtain{position:absolute;inset:0;pointer-events:none}
-#intro .curtain i{position:absolute;left:0;right:0;height:100%;top:100%;background:var(--red)}
-#intro .curtain i+i{background:var(--black)}
-.intro-ui{position:absolute;left:32px;right:32px;bottom:30px;display:flex;justify-content:space-between;align-items:center;color:#bbb;font-size:11px;letter-spacing:.2em;text-transform:uppercase;z-index:2}
-.intro-ui button{background:none;border:1px solid rgba(255,255,255,.3);color:#fff;padding:11px 18px;border-radius:40px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;transition:.3s}
-.intro-ui button:hover{background:#fff;color:#000}
-.intro-bar{position:absolute;left:0;bottom:0;height:2px;background:var(--red);width:0;z-index:2}
-.no-intro #intro{display:none}
 
 /* ---------- cursor ---------- */
 .cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:999;border-radius:50%;transform:translate(-50%,-50%)}
@@ -98,26 +89,37 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .menu-open .menu-btn i:first-child{top:22px;transform:rotate(45deg)}.menu-open .menu-btn i:last-child{top:22px;transform:rotate(-45deg)}
 .mobile-menu{position:fixed;inset:0;z-index:110;background:var(--black);clip-path:circle(0% at calc(100% - 50px) 44px);transition:clip-path .8s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;visibility:hidden}
 .menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 50px) 44px);visibility:visible}
-.mobile-menu a{font:800 clamp(40px,11vw,64px)/1.08 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
+.mobile-menu a{font:600 clamp(40px,11vw,64px)/1.08 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
 .menu-open .mobile-menu a{opacity:1;transform:none}
 .mobile-menu a:hover{color:var(--red)}
 .mobile-menu .mm-foot{margin-top:40px;color:#888;font-size:13px;line-height:1.9}
 .mobile-menu .mm-foot a{font:500 15px var(--body);letter-spacing:0;display:inline;opacity:1;transform:none;color:#ddd}
 
-/* ---------- hero ---------- */
-.hero{min-height:100svh;background:var(--black);color:#fff;position:relative;overflow:hidden;display:flex;align-items:center;padding:150px 0 120px}
+/* ---------- hero (logo film) ---------- */
+.hero{height:100svh;min-height:560px;background:#000;color:#fff;position:relative;overflow:hidden}
+.hero-video{position:absolute;inset:0;will-change:transform}
+.hero-video video{width:100%;height:100%;object-fit:cover}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,transparent 22%,transparent 70%,rgba(7,7,7,1) 100%);pointer-events:none}
+.sound-btn{display:flex;align-items:flex-end;gap:3px;height:34px;padding:0 16px;border-radius:40px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);backdrop-filter:blur(8px);color:#ddd;align-items:center}
+.sound-btn i{width:2px;height:10px;background:var(--red);border-radius:2px;transform-origin:bottom;transform:scaleY(.3);transition:transform .3s}
+.sound-btn.on i{animation:eq 1s ease-in-out infinite}.sound-btn.on i:nth-child(2){animation-delay:.2s}.sound-btn.on i:nth-child(3){animation-delay:.4s}.sound-btn.on i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1.3)}}
+.sound-btn b{font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-left:10px}
+@media(max-aspect-ratio:1/1){.hero{height:auto;min-height:0;aspect-ratio:9/10}.hero-video video{object-fit:contain;transform:scale(1.1)}}
+/* ---------- headline ---------- */
+.headline{background:var(--black);color:#fff;position:relative;overflow:hidden;padding:120px 0 150px}
+.ch{display:inline-block;will-change:transform}.headline h1 .ln{perspective:900px}
 #particles{position:absolute;inset:0;width:100%;height:100%}
 .hero-glow{position:absolute;width:900px;height:900px;border-radius:50%;left:-320px;bottom:-480px;background:radial-gradient(circle,rgba(196,18,29,.55),rgba(90,0,7,.25) 40%,transparent 68%);filter:blur(10px);pointer-events:none}
 .hero-glow.two{left:auto;right:-300px;top:-420px;bottom:auto;width:760px;height:760px;opacity:.5}
-.ribbon{position:absolute;left:-5%;width:110%;top:52%;height:340px;pointer-events:none;opacity:.9}
+.ribbon{position:absolute;left:-5%;width:110%;top:48%;height:340px;pointer-events:none;opacity:.9}
 .hero-content{position:relative;z-index:2}
-.hero .eyebrow{color:#aaa;margin-bottom:34px}
-.hero h1{font-size:clamp(58px,9vw,150px);line-height:.88}
-.hero h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--red)}
+.headline h1{font-size:clamp(58px,10vw,168px);line-height:.9;font-weight:600}
+.headline h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--red)}
 .hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:46px}
 .hero-copy{color:#a9a9a9;font-size:17px;max-width:470px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-meta{position:absolute;z-index:2;bottom:30px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;color:#777;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.hero-meta{position:absolute;z-index:2;bottom:30px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;color:#aaa;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .scroll-cue{display:flex;align-items:center;gap:12px}
 .scroll-cue span{width:1px;height:42px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
 .scroll-cue span:after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--red);animation:cue 2.2s var(--ease) infinite}
@@ -132,14 +134,14 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .marquee{background:var(--red);color:#fff;overflow:hidden;padding:22px 0;position:relative;z-index:3}
 .marquee.alt{background:var(--black);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);transform:rotate(-1.5deg) scale(1.03);margin-top:-8px}
 .mq-track{display:flex;width:max-content;will-change:transform}
-.mq-track span{display:flex;align-items:center;gap:36px;padding-right:36px;font:800 clamp(26px,3.4vw,46px)/1 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap}
+.mq-track span{display:flex;align-items:center;gap:36px;padding-right:36px;font:600 clamp(26px,3.4vw,46px)/1 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap}
 .mq-track em{font-size:1.05em;text-transform:none;font-weight:400}
 .mq-track i{font-style:normal;color:rgba(255,255,255,.5);font-size:.6em}
 .marquee.alt .mq-track span{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.55)}
 .marquee.alt .mq-track em{color:var(--red);-webkit-text-stroke:0}
 
 /* ---------- about ---------- */
-.statement{font:700 clamp(30px,4.2vw,62px)/1.12 var(--display);letter-spacing:-.045em;max-width:1180px;margin:34px 0 100px}
+.statement{font:500 clamp(30px,4.2vw,62px)/1.12 var(--display);letter-spacing:-.03em;max-width:1180px;margin:34px 0 100px}
 .statement .sw{opacity:.14;transition:none}
 .statement em{color:var(--red)}
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:start}
@@ -149,7 +151,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .about-copy p{font-size:16px}.about-copy p+p{margin-top:18px}
 .about-copy .lead{color:#1f1f1f;font-size:clamp(20px,1.9vw,25px);line-height:1.5;margin-bottom:28px;max-width:none}
 .dots-note{margin-top:46px;background:var(--black);color:#fff;border-radius:6px;padding:40px;position:relative;overflow:hidden}
-.dots-note strong{display:block;font:800 clamp(30px,3vw,44px)/1.02 var(--display);letter-spacing:-.05em}
+.dots-note strong{display:block;font:600 clamp(30px,3vw,44px)/1.02 var(--display);letter-spacing:-.05em}
 .dots-note strong em{color:var(--red)}
 .dots-note p{color:#999;font-size:14px;margin-top:18px;max-width:360px}
 .dots-note svg{position:absolute;right:-20px;top:-20px;width:200px;opacity:.5}
@@ -174,19 +176,9 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .svc-arrow{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:18px;transition:.6s var(--ease)}
 .svc:hover .svc-arrow{background:var(--red);border-color:var(--red);color:#fff;transform:rotate(45deg)}
 
-/* ---------- showreel ---------- */
-.reel{background:var(--black);color:#fff;overflow:hidden}
-.reel-head{text-align:center;padding:130px 0 60px}
-.reel-head h2{margin-top:22px}
-.reel-wrap{height:100vh;display:grid;place-items:center;overflow:hidden}
-.reel-frame{width:100%;height:100%;overflow:hidden;position:relative;transform-origin:center;will-change:transform,border-radius}
-.reel-frame video{width:100%;height:100%;object-fit:cover}
-.reel-frame .rf-ui{position:absolute;left:32px;right:32px;bottom:28px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ccc}
-.reel-frame button{background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.3);color:#fff;padding:10px 16px;border-radius:30px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;backdrop-filter:blur(6px)}
-
 /* ---------- mindset ---------- */
 .mindset{background:var(--black);color:#fff;overflow:hidden;padding:150px 0 160px}
-.big-line{font:800 clamp(80px,15vw,260px)/.9 var(--display);letter-spacing:-.07em;white-space:nowrap;will-change:transform}
+.big-line{font:600 clamp(80px,15vw,260px)/.9 var(--display);letter-spacing:-.04em;white-space:nowrap;will-change:transform}
 .big-line.outline{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
 .big-line em{color:var(--red);-webkit-text-stroke:0}
 .mindset-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:90px;align-items:end}
@@ -201,7 +193,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .step:nth-child(3){background:var(--red);color:#fff;border-color:transparent}.step:nth-child(3) p{color:rgba(255,255,255,.82)}.step:nth-child(3) .step-num{color:#fff}
 .step:nth-child(4){background:var(--stone)}
 .step-num{font:700 13px var(--display);letter-spacing:.14em;color:var(--red)}
-.step-big{position:absolute;right:-10px;top:-40px;font:800 260px/1 var(--display);letter-spacing:-.08em;opacity:.07}
+.step-big{position:absolute;right:-10px;top:-40px;font:600 260px/1 var(--display);letter-spacing:-.05em;opacity:.07}
 .step h3{font-size:clamp(34px,3vw,46px);margin-bottom:16px}
 .step p{font-size:15px;max-width:330px}
 .h-progress{height:2px;background:var(--line);margin-top:50px;position:relative}
@@ -215,7 +207,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .why-item{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid var(--line)}
 .why-item:first-child{border-top:1px solid var(--line)}
 .why-item span{font:400 40px/1 var(--serif);font-style:italic;color:var(--red)}
-.why-item strong{display:block;font:800 clamp(22px,2vw,28px)/1.1 var(--display);letter-spacing:-.04em;margin-bottom:10px}
+.why-item strong{display:block;font:600 clamp(22px,2vw,28px)/1.1 var(--display);letter-spacing:-.04em;margin-bottom:10px}
 .why-item p{font-size:15px}
 
 /* ---------- work ---------- */
@@ -244,7 +236,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .cta p{color:rgba(255,255,255,.85);max-width:520px;margin:0 auto 46px;font-size:18px}
 .cta-circle{width:190px;height:190px;border-radius:50%;background:var(--black);color:#fff;display:inline-grid;place-items:center;text-align:center;font:700 13px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;transition:background .4s,color .4s}
 .cta-circle:hover{background:#fff;color:#111}
-.cta-bg{position:absolute;inset:auto 0 -6vw;font:800 30vw/.8 var(--display);letter-spacing:-.08em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
+.cta-bg{position:absolute;inset:auto 0 -6vw;font:600 30vw/.8 var(--display);letter-spacing:-.05em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
 
 /* ---------- contact ---------- */
 .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:100px}
@@ -271,6 +263,15 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .form-actions{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
 .btn-wa{background:#111;color:#fff}.btn-wa:before{background:#1fa855}
 
+/* ---------- socials ---------- */
+.socials{display:flex;gap:12px;margin-top:26px}
+.socials a{position:relative;width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;overflow:hidden;isolation:isolate;transition:border-color .4s,transform .5s var(--ease)}
+.socials a:before{content:"";position:absolute;inset:0;background:var(--red);border-radius:50%;transform:scale(0);transition:transform .5s var(--ease);z-index:-1}
+.socials a:hover{border-color:var(--red);transform:translateY(-4px) rotate(-8deg)}.socials a:hover:before{transform:scale(1)}
+.socials svg{width:20px;height:20px;fill:#fff;transition:transform .5s var(--ease)}
+.socials a:hover svg{transform:scale(1.12)}
+.mobile-menu .socials a{display:grid;opacity:1;transform:none;font-size:0}
+.socials.light a{border-color:var(--line)}.socials.light svg{fill:var(--ink)}.socials.light a:hover svg{fill:#fff}
 /* ---------- footer ---------- */
 footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;position:relative}
 .footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:50px;padding-bottom:70px}
@@ -279,7 +280,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 .footer-col h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;color:#666}
 .footer-col a,.footer-col span{display:block;color:#ccc;font-size:14px;margin:10px 0;transition:.3s}
 .footer-col a:hover{color:var(--red);transform:translateX(4px)}
-.footer-word{font:800 23vw/.78 var(--display);letter-spacing:-.08em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);text-align:center;margin:20px 0 -2vw;user-select:none;white-space:nowrap}
+.footer-word{font:600 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);text-align:center;margin:20px 0 -2vw;user-select:none;white-space:nowrap}
 .footer-word span{display:inline-block}
 .footer-word .dot{width:.16em;margin-left:.04em}.footer-word .dot svg{width:100%;height:auto;display:block}
 .footer-bottom{border-top:1px solid #222;padding-top:24px;display:flex;justify-content:space-between;align-items:center;color:#666;font-size:11px;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:2;gap:16px}
@@ -312,7 +313,8 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
   .container{width:calc(100% - 40px)}
   .section{padding:96px 0}
   nav{height:74px}.brand img{height:38px}
-  .hero{padding:130px 0 110px}
+  .headline{padding:80px 0 110px}
+  .hero-meta .scroll-cue{display:none}
   .hero-bottom{flex-direction:column;align-items:flex-start;gap:30px;margin-top:34px}
   .hero-copy{font-size:15px}
   .hero-meta{font-size:8px}.hero-meta .loc{display:none}
@@ -339,15 +341,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 }
 </style>
 </head>
-<body class="locked">
-
-<!-- ===== Intro: logo animation ===== -->
-<div id="intro" aria-hidden="true">
-  <video id="introVideo" src="assets/logo-intro.mp4" poster="assets/intro-poster.jpg" muted playsinline preload="auto"></video>
-  <div class="intro-ui"><button id="introSound" type="button">Sound On</button><button id="introSkip" type="button">Skip Intro →</button></div>
-  <div class="intro-bar" id="introBar"></div>
-  <div class="curtain"><i></i><i></i></div>
-</div>
+<body>
 
 <div class="cursor" id="cursor"></div><div class="cursor-dot" id="cursorDot"></div>
 <div class="progress" id="progress"></div>
@@ -363,12 +357,25 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 
 <div class="mobile-menu" id="mobileMenu">
   <a href="#home" style="transition-delay:.15s">Home</a><a href="#about" style="transition-delay:.2s">About</a><a href="#services" style="transition-delay:.25s">Services</a><a href="#approach" style="transition-delay:.3s">Approach</a><a href="#work" style="transition-delay:.35s">Work</a><a href="#contact" style="transition-delay:.4s" class="red">Let's Talk</a>
-  <div class="mm-foot"><a href="mailto:bridgdmediaagency@gmail.com">bridgdmediaagency@gmail.com</a><br><a href="tel:+923366870338">+92 336 6870338</a><br>Karachi, Pakistan</div>
+  <div class="mm-foot"><a href="mailto:bridgdmediaagency@gmail.com">bridgdmediaagency@gmail.com</a><br>Karachi, Pakistan<div class="socials"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
 </div>
 
 <main>
-<!-- ===== Hero ===== -->
+<!-- ===== Hero: logo film ===== -->
 <section class="hero" id="home">
+  <div class="hero-video" id="heroVideoWrap">
+    <video id="heroVideo" src="assets/logo-intro.mp4" poster="assets/intro-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+    <div class="hero-shade"></div>
+  </div>
+  <div class="container hero-meta">
+    <span class="scroll-cue"><span></span>Scroll to explore</span>
+    <button class="sound-btn" id="heroSound" type="button" aria-label="Toggle sound"><i></i><i></i><i></i><i></i><b>Sound</b></button>
+    <span class="loc">Karachi, Pakistan · Working Everywhere</span>
+  </div>
+</section>
+
+<!-- ===== Headline ===== -->
+<section class="headline" id="headline">
   <canvas id="particles"></canvas>
   <div class="hero-glow"></div><div class="hero-glow two"></div>
   <svg class="ribbon" viewBox="0 0 1600 340" preserveAspectRatio="none" aria-hidden="true">
@@ -381,15 +388,14 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
     <path id="rib3" d="M0 230 C 280 240, 400 30, 740 90 S 1180 270, 1600 50" fill="none" stroke="url(#rg2)" stroke-width="1"/>
   </svg>
   <div class="badge" aria-hidden="true">
-    <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text fill="#ddd" font-size="10.5" letter-spacing="3.6" font-family="DM Sans" font-weight="600"><textPath href="#circ">STRATEGY • CREATIVITY • CONNECTION • </textPath></text></svg><b></b>
+    <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text fill="#ddd" font-size="10.5" letter-spacing="3.6" font-family="Satoshi, sans-serif" font-weight="500"><textPath href="#circ">STRATEGY • CREATIVITY • CONNECTION • </textPath></text></svg><b></b>
   </div>
   <div class="container hero-content">
-    <div class="eyebrow hero-eyebrow">Independent Creative &amp; Marketing Agency</div>
     <h1 aria-label="Bridging Ideas. Building Brands.">
-      <span class="ln"><span>Bridging</span></span>
-      <span class="ln"><span><em class="serif">ideas.</em></span></span>
-      <span class="ln"><span>Building</span></span>
-      <span class="ln"><span>Brands<span class="red">.</span></span></span>
+      <span class="ln"><span data-chars>Bridging</span></span>
+      <span class="ln"><span><em class="serif" data-chars>ideas.</em></span></span>
+      <span class="ln"><span data-chars>Building</span></span>
+      <span class="ln"><span><span data-chars>Brands</span><span class="red">.</span></span></span>
     </h1>
     <div class="hero-bottom">
       <p class="hero-copy">We connect creativity with strategy to build brands that stand out, connect and grow. From bold ideas to meaningful brand experiences, we help businesses move forward.</p>
@@ -399,7 +405,6 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
       </div>
     </div>
   </div>
-  <div class="container hero-meta"><span class="scroll-cue"><span></span>Scroll to explore</span><span class="loc">Karachi, Pakistan · Working Everywhere</span></div>
 </section>
 
 <div class="marquee" data-mq="1"><div class="mq-track"><span>Creative Thinking <i>✳</i> <em>Strategic</em> Minds <i>✳</i> Meaningful Connections <i>✳</i> Brands That <em>Move</em> <i>✳</i></span></div></div>
@@ -443,15 +448,6 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
     <a class="svc" href="#contact" data-service="Website Development & SEO"><span class="svc-num">10</span><h3>Website Development &amp; SEO</h3><p>User-focused digital experiences designed for usability, discoverability and growth.</p><span class="svc-arrow">↗</span></a>
   </div>
 </div></section>
-
-<!-- ===== Showreel ===== -->
-<section class="reel" id="reel">
-  <div class="container reel-head"><div class="eyebrow rv">Identity in Motion</div><h2 data-split>The bridge, <em class="red">brought to life.</em></h2></div>
-  <div class="reel-wrap"><div class="reel-frame" id="reelFrame" data-cursor="view">
-    <video id="reelVideo" src="assets/logo-intro.mp4" poster="assets/intro-poster.jpg" muted loop playsinline preload="metadata"></video>
-    <div class="rf-ui"><span>Bridgd — Brand Film</span><button id="reelSound" type="button">Sound On</button></div>
-  </div></div>
-</section>
 
 <!-- ===== Mindset ===== -->
 <section class="mindset">
@@ -524,10 +520,10 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
     <p class="lead rv">Have a project, an idea or simply want to explore possibilities? Tell us a little about it. We'd love to hear from you.</p>
     <div class="c-list">
       <a class="c-item rv" href="mailto:bridgdmediaagency@gmail.com"><div><span>Email</span><strong>bridgdmediaagency@gmail.com</strong></div><b>↗</b></a>
-      <a class="c-item rv" href="tel:+923366870338"><div><span>Phone</span><strong>+92 336 6870338</strong></div><b>↗</b></a>
       <a class="c-item rv" href="https://wa.me/923366870338" target="_blank" rel="noopener"><div><span>WhatsApp</span><strong>Chat with us instantly</strong></div><b>↗</b></a>
       <div class="c-item rv"><div><span>Location</span><strong>Karachi, Pakistan</strong></div><b>●</b></div>
     </div>
+    <div class="rv"><div class="socials light"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
   </div>
   <div class="form-card rv">
     <h3>Tell us about your project</h3><p>Fill this in and send it by email or WhatsApp — whichever you prefer.</p>
@@ -549,10 +545,11 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 <footer>
   <div class="container">
     <div class="footer-top">
-      <div class="footer-brand"><img src="assets/bridgd-logo-sm.png" alt="Bridgd Media Agency"><p>Bridging ideas. Building brands. Connecting creativity, strategy and communication to help brands move forward.</p></div>
+      <div class="footer-brand"><img src="assets/bridgd-logo-sm.png" alt="Bridgd Media Agency"><p>Bridging ideas. Building brands. Connecting creativity, strategy and communication to help brands move forward.</p><div class="socials"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
       <div class="footer-col"><h4>Explore</h4><a href="#about">About Us</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a href="#work">Our Work</a></div>
-      <div class="footer-col"><h4>Contact</h4><a href="mailto:bridgdmediaagency@gmail.com">Email Us</a><a href="tel:+923366870338">+92 336 6870338</a><a href="https://wa.me/923366870338" target="_blank" rel="noopener">WhatsApp</a></div>
-      <div class="footer-col"><h4>Studio</h4><span>Karachi, Pakistan</span><span>Working Everywhere</span></div>
+      <div class="footer-col"><h4>Contact</h4><a href="mailto:bridgdmediaagency@gmail.com">Email Us</a><a href="https://wa.me/923366870338" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="footer-col"><h4>Follow</h4><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
+      
     </div>
     <div class="footer-word" aria-hidden="true"><span>b</span><span>r</span><span>i</span><span>d</span><span>g</span><span>d</span><span class="dot"><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#f0444b"/></svg></span></div>
     <div class="footer-bottom"><span>© <span id="year"></span> Bridgd Media Agency. All Rights Reserved.</span><span>Bridging Ideas. Building Brands.</span><button class="to-top" id="toTop" aria-label="Back to top">↑</button></div>
@@ -579,7 +576,6 @@ if(!reduce&&typeof Lenis!=='undefined'){
   lenis=new Lenis({duration:1.15,smoothWheel:true});
   if(hasGsap){lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
   else{const raf=t=>{lenis.raf(t);requestAnimationFrame(raf)};requestAnimationFrame(raf)}
-  lenis.stop();
 }
 function scrollToTarget(target){if(lenis){lenis.scrollTo(target,{offset:-70,duration:1.4})}else{const el=typeof target==='string'?document.querySelector(target):target;(el||document.body).scrollIntoView({behavior:reduce?'auto':'smooth'})}}
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const id=a.getAttribute('href');if(id.length<2)return;const t=document.querySelector(id);if(!t)return;e.preventDefault();closeMenu();scrollToTarget(id==='#home'?0:t)}));
@@ -593,56 +589,28 @@ function splitWords(el,cls){
   walk(el);
 }
 
-/* ---------- intro ---------- */
-const intro=document.getElementById('intro'),iv=document.getElementById('introVideo'),ibar=document.getElementById('introBar');
-let seen=false;try{seen=sessionStorage.getItem('bridgdIntro')==='1'}catch(e){}
-if(/[?&]nointro/.test(location.search))seen=true;
-let introDone=false;
-function endIntro(){
-  if(introDone)return;introDone=true;
-  try{sessionStorage.setItem('bridgdIntro','1')}catch(e){}
-  const finish=()=>{intro.style.display='none';iv.pause();document.body.classList.remove('locked');if(lenis)lenis.start();heroIn()};
-  if(hasGsap&&!reduce){
-    const cs=intro.querySelectorAll('.curtain i');
-    gsap.timeline({onComplete:finish})
-      .to(cs[0],{top:0,duration:.7,ease:'power4.inOut'})
-      .to(cs[1],{top:0,duration:.7,ease:'power4.inOut'},'-=.5')
-      .set([iv,'.intro-ui','.intro-bar'],{opacity:0})
-      .set(intro,{background:'transparent'})
-      .to(cs[0],{top:'-100%',duration:.8,ease:'power4.inOut'})
-      .to(cs[1],{top:'-100%',duration:.8,ease:'power4.inOut'},'-=.65');
-  }else finish();
-}
-if(seen||reduce){intro.style.display='none';document.body.classList.remove('locked');if(lenis)lenis.start();requestAnimationFrame(()=>heroIn())}
-else{
-  const p=iv.play();if(p&&p.catch)p.catch(()=>setTimeout(endIntro,2200));
-  iv.addEventListener('timeupdate',()=>{if(iv.duration)ibar.style.width=(iv.currentTime/iv.duration*100)+'%'});
-  iv.addEventListener('ended',endIntro);
-  iv.addEventListener('error',endIntro);
-  document.getElementById('introSkip').addEventListener('click',endIntro);
-  const sb=document.getElementById('introSound');
-  sb.addEventListener('click',()=>{iv.muted=!iv.muted;sb.textContent=iv.muted?'Sound On':'Sound Off'});
-  setTimeout(endIntro,13000);
-}
-
-/* ---------- hero entrance ---------- */
-let heroPlayed=false;
-function heroIn(){
-  if(heroPlayed)return;heroPlayed=true;
-  if(!hasGsap||reduce)return;
-  const tl=gsap.timeline({defaults:{ease:'expo.out'}});
-  tl.fromTo('.hero h1 .ln>span',{yPercent:110,rotate:4},{yPercent:0,rotate:0,duration:1.4,stagger:.1})
-    .from('.hero-eyebrow',{opacity:0,y:20,duration:1},0.2)
-    .from('.hero-copy,.hero-actions .btn',{opacity:0,y:30,duration:1.2,stagger:.1},0.5)
-    .from('.hero-meta,.badge',{opacity:0,duration:1.2},0.8)
-    .from('#header nav',{opacity:0,y:-24,duration:1.2},0.3);
-  ['#rib1','#rib2','#rib3'].forEach((id,i)=>{const p=document.querySelector(id);const L=p.getTotalLength();gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2.6,delay:.3+i*.2,ease:'power3.inOut'})});
-}
+/* ---------- hero film + headline ---------- */
+const hv=document.getElementById('heroVideo'),hs=document.getElementById('heroSound');
+{const p=hv.play();if(p&&p.catch)p.catch(()=>{})}
+hs.addEventListener('click',()=>{hv.muted=!hv.muted;hs.classList.toggle('on',!hv.muted);if(!hv.muted){hv.currentTime=0;const p=hv.play();if(p&&p.catch)p.catch(()=>{})}});
+new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const p=hv.play();if(p&&p.catch)p.catch(()=>{})}else hv.pause()})},{threshold:.05}).observe(hv);
+function splitChars(el){const t=el.textContent;el.textContent='';[...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.textContent=c;el.appendChild(s)})}
 if(hasGsap&&!reduce){
-  gsap.set('.hero h1 .ln>span',{yPercent:110});
-  gsap.to('.ribbon',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.to('.hero-content',{y:-120,opacity:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  // logo film: gentle zoom-out & fade as you scroll past
+  gsap.fromTo('#heroVideoWrap',{scale:1.08},{scale:1,duration:2.4,ease:'expo.out'});
+  gsap.to('#heroVideoWrap',{scale:.86,opacity:.25,yPercent:18,borderRadius:28,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.from('#header nav,.hero-meta',{opacity:0,y:-20,duration:1.4,delay:.4,ease:'expo.out'});
+  // headline: characters rise in with a twist
+  document.querySelectorAll('[data-chars]').forEach(splitChars);
+  const hl=gsap.timeline({scrollTrigger:{trigger:'.headline',start:'top 70%'}});
+  hl.from('.headline h1 .ch',{yPercent:120,rotateX:-80,opacity:0,transformOrigin:'50% 100%',duration:1.3,ease:'expo.out',stagger:.025})
+    .from('.hero-copy,.hero-actions .btn',{opacity:0,y:30,duration:1.2,stagger:.1,ease:'expo.out'},'-=0.9')
+    .from('.badge',{opacity:0,scale:.6,duration:1.2,ease:'back.out(2)'},'-=1');
+  ['#rib1','#rib2','#rib3'].forEach((id,i)=>{const p=document.querySelector(id);const L=p.getTotalLength();gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'.headline',start:'top 80%',end:'bottom 40%',scrub:1+i*.3}})});
   gsap.to('.ribbon path',{attr:{transform:'translate(0,14)'},duration:3.5,yoyo:true,repeat:-1,ease:'sine.inOut',stagger:.4});
+  gsap.to('.headline h1',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.headline',start:'top bottom',end:'bottom top',scrub:true}});
+  // char hover wiggle
+  document.querySelectorAll('.headline h1 .ch').forEach(c=>c.addEventListener('mouseenter',()=>gsap.fromTo(c,{y:0},{y:-18,color:'#f0444b',duration:.25,yoyo:true,repeat:1,ease:'power2.out',onComplete:()=>gsap.set(c,{clearProps:'color'})})));
 }
 
 /* ---------- particles (embers like the logo film) ---------- */
@@ -686,7 +654,7 @@ if(lenis)lenis.on('scroll',e=>onScroll(e.scroll));else addEventListener('scroll'
 
 /* ---------- mobile menu ---------- */
 const menuBtn=document.getElementById('menuBtn');
-function closeMenu(){document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');if(lenis&&introDone||lenis&&seen)lenis.start()}
+function closeMenu(){document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');if(lenis)lenis.start()}
 menuBtn.addEventListener('click',()=>{const open=document.body.classList.toggle('menu-open');menuBtn.setAttribute('aria-expanded',String(open));header.classList.remove('hide');if(lenis){open?lenis.stop():lenis.start()}});
 
 /* ---------- cursor ---------- */
@@ -707,6 +675,9 @@ if(finePointer&&!reduce){
     el.addEventListener('mouseleave',()=>{el.style.transition='transform .8s cubic-bezier(.22,1,.36,1)';el.style.transform='';setTimeout(()=>el.style.transition='',800)});
   });
 }
+
+/* ---------- nav scramble on hover ---------- */
+if(!reduce)document.querySelectorAll('.navlinks a:not(.navbtn),.footer-col a').forEach(a=>{const orig=a.textContent,chars='ABCDEFGHIJKLMNOPQRSTUVWXYZ';let t;a.addEventListener('mouseenter',()=>{let i=0;clearInterval(t);t=setInterval(()=>{a.textContent=orig.split('').map((c,k)=>k<i||c===' '?c:chars[Math.random()*26|0]).join('');if(++i>orig.length){clearInterval(t);a.textContent=orig}},28)})});
 
 /* ---------- marquees (scroll-velocity aware) ---------- */
 document.querySelectorAll('.marquee').forEach(m=>{
@@ -742,11 +713,6 @@ if(hasGsap&&!reduce){
   gsap.from('.footer-word span',{yPercent:100,opacity:0,duration:1.2,ease:'expo.out',stagger:.06,scrollTrigger:{trigger:'.footer-word',start:'top 95%'}});
 
   const mm=gsap.matchMedia();
-  // showreel grows
-  mm.add('(min-width:681px)',()=>{
-    gsap.fromTo('#reelFrame',{scale:.5,borderRadius:28},{scale:1,borderRadius:0,ease:'none',scrollTrigger:{trigger:'.reel-wrap',start:'top top',end:'+=100%',scrub:true,pin:true}});
-  });
-  mm.add('(max-width:680px)',()=>{gsap.fromTo('#reelFrame',{scale:.8,borderRadius:20},{scale:1,borderRadius:8,ease:'none',scrollTrigger:{trigger:'.reel-wrap',start:'top 90%',end:'top 20%',scrub:true}})});
   // horizontal approach
   mm.add('(min-width:901px)',()=>{
     const track=document.getElementById('hTrack');
@@ -759,10 +725,6 @@ if(hasGsap&&!reduce){
   document.querySelectorAll('.statement .sw').forEach(s=>s.style.opacity=1);
 }
 
-/* ---------- showreel playback ---------- */
-const rv=document.getElementById('reelVideo'),rs=document.getElementById('reelSound');
-new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const p=rv.play();if(p&&p.catch)p.catch(()=>{})}else rv.pause()})},{threshold:.25}).observe(rv);
-rs.addEventListener('click',e=>{e.stopPropagation();rv.muted=!rv.muted;rs.textContent=rv.muted?'Sound On':'Sound Off';if(!rv.muted){rv.currentTime=0;rv.play()}});
 
 /* ---------- service rows prefill the form ---------- */
 document.querySelectorAll('.svc').forEach(s=>s.addEventListener('click',()=>{const sel=document.getElementById('service');[...sel.options].forEach(o=>{if(o.text===s.dataset.service)sel.value=o.value||o.text})}));

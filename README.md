@@ -2,7 +2,7 @@
 
 Bridging Ideas. Building Brands.
 
-A one-page, fully animated agency website (logo-film intro, smooth scrolling, scroll-driven animations, custom cursor, horizontal process section, contact form that sends by email or WhatsApp).
+A one-page, fully animated agency website (logo-film hero, smooth scrolling, scroll-driven animations, custom cursor, horizontal process section, contact form that sends by email or WhatsApp).
 
 ## Files
 - `index.html` — the whole site (HTML, CSS, JS in one file)
@@ -18,7 +18,8 @@ A one-page, fully animated agency website (logo-film intro, smooth scrolling, sc
 
 ## Contact details used
 - Email: bridgdmediaagency@gmail.com
+- Instagram: instagram.com/bridgdmedia · Facebook: facebook.com/Bridgdmediaagency · LinkedIn: linkedin.com/company/bridgdmediaagency
+
 ## Before launch
 - Replace the stock photos in **Selected Work** and **About** with real Bridgd projects.
-- Add Instagram / LinkedIn / Facebook links in the footer once ready.
-- Tip: add `?nointro` to the URL to skip the intro while testing.
+
