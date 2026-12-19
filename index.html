@@ -13,13 +13,13 @@
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{
   --red:#f0444b;--red2:#c4121d;--deep:#5a0007;--black:#070707;--ink:#121212;--paper:#f4f2ee;--stone:#e8e5df;
   --muted:#7a7a7a;--line:rgba(18,18,18,.12);--line-d:rgba(255,255,255,.1);
-  --display:"Clash Display","Manrope",system-ui,sans-serif;--body:"Satoshi","DM Sans",system-ui,sans-serif;--serif:"Instrument Serif",serif;
+  --display:"Syne",system-ui,sans-serif;--body:"Satoshi","DM Sans",system-ui,sans-serif;--serif:"Instrument Serif",serif;
   --max:1320px;--ease:cubic-bezier(.22,1,.36,1)
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -35,8 +35,10 @@ button{font:inherit;cursor:pointer}
 .dark{background:var(--black);color:#fff}
 .eyebrow{display:inline-flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:700}
 .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(240,68,75,.18)}
-h1,h2,h3{font-family:var(--display);letter-spacing:-.035em;line-height:.95;font-weight:600}
-h2{font-size:clamp(44px,6.4vw,96px)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.045em;line-height:.92;font-weight:800}
+h1,h2{text-transform:uppercase}
+h1 em,h2 em{text-transform:none;letter-spacing:-.02em;font-size:1.08em;line-height:.8}
+h2{font-size:clamp(40px,5.8vw,88px)}
 h3{font-size:26px;letter-spacing:-.04em}
 em,.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em}
 .red{color:var(--red)}
@@ -89,7 +91,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .menu-open .menu-btn i:first-child{top:22px;transform:rotate(45deg)}.menu-open .menu-btn i:last-child{top:22px;transform:rotate(-45deg)}
 .mobile-menu{position:fixed;inset:0;z-index:110;background:var(--black);clip-path:circle(0% at calc(100% - 50px) 44px);transition:clip-path .8s var(--ease);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;visibility:hidden}
 .menu-open .mobile-menu{clip-path:circle(150% at calc(100% - 50px) 44px);visibility:visible}
-.mobile-menu a{font:600 clamp(40px,11vw,64px)/1.08 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
+.mobile-menu a{font:800 clamp(40px,11vw,64px)/1.08 var(--display);letter-spacing:-.05em;color:#fff;display:block;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
 .menu-open .mobile-menu a{opacity:1;transform:none}
 .mobile-menu a:hover{color:var(--red)}
 .mobile-menu .mm-foot{margin-top:40px;color:#888;font-size:13px;line-height:1.9}
@@ -114,7 +116,8 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .hero-glow.two{left:auto;right:-300px;top:-420px;bottom:auto;width:760px;height:760px;opacity:.5}
 .ribbon{position:absolute;left:-5%;width:110%;top:48%;height:340px;pointer-events:none;opacity:.9}
 .hero-content{position:relative;z-index:2}
-.headline h1{font-size:clamp(58px,10vw,168px);line-height:.9;font-weight:600}
+.headline h1{font-size:clamp(46px,9.4vw,160px);line-height:.88;font-weight:800}
+.headline h1 .ln:nth-child(3) .ch{color:transparent;-webkit-text-stroke:2px #fff}
 .headline h1 .serif{font-weight:400;letter-spacing:-.03em;color:var(--red)}
 .hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:46px}
 .hero-copy{color:#a9a9a9;font-size:17px;max-width:470px}
@@ -134,14 +137,14 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .marquee{background:var(--red);color:#fff;overflow:hidden;padding:22px 0;position:relative;z-index:3}
 .marquee.alt{background:var(--black);border-top:1px solid var(--line-d);border-bottom:1px solid var(--line-d);transform:rotate(-1.5deg) scale(1.03);margin-top:-8px}
 .mq-track{display:flex;width:max-content;will-change:transform}
-.mq-track span{display:flex;align-items:center;gap:36px;padding-right:36px;font:600 clamp(26px,3.4vw,46px)/1 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap}
+.mq-track span{display:flex;align-items:center;gap:36px;padding-right:36px;font:800 clamp(26px,3.4vw,46px)/1 var(--display);letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap}
 .mq-track em{font-size:1.05em;text-transform:none;font-weight:400}
 .mq-track i{font-style:normal;color:rgba(255,255,255,.5);font-size:.6em}
 .marquee.alt .mq-track span{color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.55)}
 .marquee.alt .mq-track em{color:var(--red);-webkit-text-stroke:0}
 
 /* ---------- about ---------- */
-.statement{font:500 clamp(30px,4.2vw,62px)/1.12 var(--display);letter-spacing:-.03em;max-width:1180px;margin:34px 0 100px}
+.statement{font:700 clamp(28px,3.9vw,58px)/1.1 var(--display);letter-spacing:-.04em;max-width:1180px;margin:34px 0 100px}
 .statement .sw{opacity:.14;transition:none}
 .statement em{color:var(--red)}
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:90px;align-items:start}
@@ -151,7 +154,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .about-copy p{font-size:16px}.about-copy p+p{margin-top:18px}
 .about-copy .lead{color:#1f1f1f;font-size:clamp(20px,1.9vw,25px);line-height:1.5;margin-bottom:28px;max-width:none}
 .dots-note{margin-top:46px;background:var(--black);color:#fff;border-radius:6px;padding:40px;position:relative;overflow:hidden}
-.dots-note strong{display:block;font:600 clamp(30px,3vw,44px)/1.02 var(--display);letter-spacing:-.05em}
+.dots-note strong{display:block;font:800 clamp(30px,3vw,44px)/1.02 var(--display);letter-spacing:-.05em}
 .dots-note strong em{color:var(--red)}
 .dots-note p{color:#999;font-size:14px;margin-top:18px;max-width:360px}
 .dots-note svg{position:absolute;right:-20px;top:-20px;width:200px;opacity:.5}
@@ -168,7 +171,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .svc:before{content:"";position:absolute;inset:0;background:var(--black);z-index:-1;transform:scaleY(0);transform-origin:bottom;transition:transform .6s var(--ease)}
 .svc:hover:before{transform:scaleY(1)}
 .svc:hover{color:#fff}
-.svc-num{font:600 14px var(--display);color:var(--red)}
+.svc-num{font:800 14px var(--display);color:var(--red)}
 .svc h3{font-size:clamp(24px,2.6vw,40px);transition:transform .6s var(--ease)}
 .svc:hover h3{transform:translateX(14px)}
 .svc p{font-size:14px;max-width:400px;transition:color .5s}
@@ -178,7 +181,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 
 /* ---------- mindset ---------- */
 .mindset{background:var(--black);color:#fff;overflow:hidden;padding:150px 0 160px}
-.big-line{font:600 clamp(80px,15vw,260px)/.9 var(--display);letter-spacing:-.04em;white-space:nowrap;will-change:transform}
+.big-line{font:800 clamp(80px,15vw,260px)/.9 var(--display);letter-spacing:-.04em;white-space:nowrap;will-change:transform}
 .big-line.outline{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
 .big-line em{color:var(--red);-webkit-text-stroke:0}
 .mindset-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;margin-top:90px;align-items:end}
@@ -193,7 +196,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .step:nth-child(3){background:var(--red);color:#fff;border-color:transparent}.step:nth-child(3) p{color:rgba(255,255,255,.82)}.step:nth-child(3) .step-num{color:#fff}
 .step:nth-child(4){background:var(--stone)}
 .step-num{font:700 13px var(--display);letter-spacing:.14em;color:var(--red)}
-.step-big{position:absolute;right:-10px;top:-40px;font:600 260px/1 var(--display);letter-spacing:-.05em;opacity:.07}
+.step-big{position:absolute;right:-10px;top:-40px;font:800 260px/1 var(--display);letter-spacing:-.05em;opacity:.07}
 .step h3{font-size:clamp(34px,3vw,46px);margin-bottom:16px}
 .step p{font-size:15px;max-width:330px}
 .h-progress{height:2px;background:var(--line);margin-top:50px;position:relative}
@@ -207,7 +210,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .why-item{display:grid;grid-template-columns:70px 1fr;gap:20px;padding:34px 0;border-bottom:1px solid var(--line)}
 .why-item:first-child{border-top:1px solid var(--line)}
 .why-item span{font:400 40px/1 var(--serif);font-style:italic;color:var(--red)}
-.why-item strong{display:block;font:600 clamp(22px,2vw,28px)/1.1 var(--display);letter-spacing:-.04em;margin-bottom:10px}
+.why-item strong{display:block;font:800 clamp(22px,2vw,28px)/1.1 var(--display);letter-spacing:-.04em;margin-bottom:10px}
 .why-item p{font-size:15px}
 
 /* ---------- work ---------- */
@@ -236,7 +239,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .cta p{color:rgba(255,255,255,.85);max-width:520px;margin:0 auto 46px;font-size:18px}
 .cta-circle{width:190px;height:190px;border-radius:50%;background:var(--black);color:#fff;display:inline-grid;place-items:center;text-align:center;font:700 13px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;transition:background .4s,color .4s}
 .cta-circle:hover{background:#fff;color:#111}
-.cta-bg{position:absolute;inset:auto 0 -6vw;font:600 30vw/.8 var(--display);letter-spacing:-.05em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
+.cta-bg{position:absolute;inset:auto 0 -6vw;font:800 30vw/.8 var(--display);letter-spacing:-.05em;color:rgba(0,0,0,.08);white-space:nowrap;pointer-events:none}
 
 /* ---------- contact ---------- */
 .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:100px}
@@ -261,7 +264,7 @@ nav{height:88px;display:flex;align-items:center;justify-content:space-between}
 .field:focus-within:after{transform:scaleX(1)}
 .field textarea{min-height:110px;resize:vertical}
 .form-actions{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-.btn-wa{background:#111;color:#fff}.btn-wa:before{background:#1fa855}
+
 
 /* ---------- socials ---------- */
 .socials{display:flex;gap:12px;margin-top:26px}
@@ -280,19 +283,12 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
 .footer-col h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:22px;color:#666}
 .footer-col a,.footer-col span{display:block;color:#ccc;font-size:14px;margin:10px 0;transition:.3s}
 .footer-col a:hover{color:var(--red);transform:translateX(4px)}
-.footer-word{font:600 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);text-align:center;margin:20px 0 -2vw;user-select:none;white-space:nowrap}
+.footer-word{font:800 23vw/.78 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);text-align:center;margin:20px 0 -2vw;user-select:none;white-space:nowrap}
 .footer-word span{display:inline-block}
 .footer-word .dot{width:.16em;margin-left:.04em}.footer-word .dot svg{width:100%;height:auto;display:block}
 .footer-bottom{border-top:1px solid #222;padding-top:24px;display:flex;justify-content:space-between;align-items:center;color:#666;font-size:11px;letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:2;gap:16px}
 .to-top{background:none;border:1px solid #333;color:#ccc;width:46px;height:46px;border-radius:50%;transition:.4s}
 .to-top:hover{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-4px)}
-
-/* ---------- whatsapp float ---------- */
-.wa-float{position:fixed;right:24px;bottom:24px;z-index:90;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(31,168,85,.6);transition:transform .4s var(--ease)}
-.wa-float:hover{transform:scale(1.1) rotate(-8deg)}
-.wa-float:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1fa855;animation:pulse 2.4s ease-out infinite}
-@keyframes pulse{to{transform:scale(1.7);opacity:0}}
-.wa-float svg{width:28px;height:28px;fill:#fff}
 
 /* ---------- responsive ---------- */
 @media(max-width:1000px){
@@ -333,7 +329,6 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
   .footer-bottom{flex-direction:column;align-items:flex-start}
   .dots-note{padding:30px}
   .intro-ui{left:18px;right:18px;bottom:20px}
-  .wa-float{right:16px;bottom:16px;width:52px;height:52px}
 }
 @media(prefers-reduced-motion:reduce){
   *,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}
@@ -520,13 +515,12 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
     <p class="lead rv">Have a project, an idea or simply want to explore possibilities? Tell us a little about it. We'd love to hear from you.</p>
     <div class="c-list">
       <a class="c-item rv" href="mailto:bridgdmediaagency@gmail.com"><div><span>Email</span><strong>bridgdmediaagency@gmail.com</strong></div><b>↗</b></a>
-      <a class="c-item rv" href="https://wa.me/923366870338" target="_blank" rel="noopener"><div><span>WhatsApp</span><strong>Chat with us instantly</strong></div><b>↗</b></a>
       <div class="c-item rv"><div><span>Location</span><strong>Karachi, Pakistan</strong></div><b>●</b></div>
     </div>
     <div class="rv"><div class="socials light"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
   </div>
   <div class="form-card rv">
-    <h3>Tell us about your project</h3><p>Fill this in and send it by email or WhatsApp — whichever you prefer.</p>
+    <h3>Tell us about your project</h3><p>Fill this in and it opens a ready-to-send email to our team.</p>
     <form class="form" id="contactForm" novalidate>
       <div class="field"><input id="name" name="name" required placeholder=" "><label for="name">Your Name *</label></div>
       <div class="field"><input id="email" name="email" type="email" required placeholder=" "><label for="email">Email Address *</label></div>
@@ -535,7 +529,6 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
       <div class="field full"><textarea id="message" name="message" required placeholder=" "></textarea><label for="message">Tell us about your project *</label></div>
       <div class="form-actions">
         <button class="btn btn-red" type="submit" data-magnetic>Send via Email <span class="ar">↗</span></button>
-        <button class="btn btn-wa" type="button" id="waSend" data-magnetic>Send via WhatsApp <span class="ar">↗</span></button>
       </div>
     </form>
   </div>
@@ -547,7 +540,7 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
     <div class="footer-top">
       <div class="footer-brand"><img src="assets/bridgd-logo-sm.png" alt="Bridgd Media Agency"><p>Bridging ideas. Building brands. Connecting creativity, strategy and communication to help brands move forward.</p><div class="socials"><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4C15.5 4 15.1 4 12 4zm0 3.1a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8zm0 8a3.1 3.1 0 100-6.2 3.1 3.1 0 000 6.2zm6.2-8.2a1.1 1.1 0 11-2.3 0 1.1 1.1 0 012.3 0z"/></svg></a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21.9v-8.1h2.7l.4-3.2h-3.1V8.6c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6v3.2h2.7v8.1h3.2z"/></svg></a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 110 5 2.5 2.5 0 010-5zM3 9.5h4V21H3V9.5zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4V9.5z"/></svg></a></div></div>
       <div class="footer-col"><h4>Explore</h4><a href="#about">About Us</a><a href="#services">Services</a><a href="#approach">Our Approach</a><a href="#work">Our Work</a></div>
-      <div class="footer-col"><h4>Contact</h4><a href="mailto:bridgdmediaagency@gmail.com">Email Us</a><a href="https://wa.me/923366870338" target="_blank" rel="noopener">WhatsApp</a></div>
+      <div class="footer-col"><h4>Contact</h4><a href="mailto:bridgdmediaagency@gmail.com">Email Us</a></div>
       <div class="footer-col"><h4>Follow</h4><a href="https://www.instagram.com/bridgdmedia/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/Bridgdmediaagency/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/company/bridgdmediaagency" target="_blank" rel="noopener">LinkedIn</a></div>
       
     </div>
@@ -556,14 +549,13 @@ footer{background:var(--black);color:#fff;padding:110px 0 30px;overflow:hidden;p
   </div>
 </footer>
 
-<a class="wa-float" href="https://wa.me/923366870338" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.9-1.9-6 0-5.9 4.9-10.7 11-10.7s11 4.8 11 10.7-4.9 10.8-11 10.8zm6-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.4z"/></svg></a>
 
 <script src="assets/js/gsap.min.js"></script>
 <script src="assets/js/ScrollTrigger.min.js"></script>
 <script src="assets/js/lenis.min.js"></script>
 <script>
 (function(){
-const EMAIL='bridgdmediaagency@gmail.com', WA='923366870338';
+const EMAIL='bridgdmediaagency@gmail.com';
 const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const hasGsap=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
 const finePointer=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
@@ -737,7 +729,6 @@ function collect(){
   return `Name: ${d.get('name')}\nEmail: ${d.get('email')}\nCompany: ${d.get('company')||'Not provided'}\nService: ${d.get('service')||'Not specified'}\n\nProject:\n${d.get('message')}`;
 }
 form.addEventListener('submit',e=>{e.preventDefault();const body=collect();if(!body)return;location.href=`mailto:${EMAIL}?subject=${encodeURIComponent('Project Inquiry — Bridgd Media Agency')}&body=${encodeURIComponent(body)}`});
-document.getElementById('waSend').addEventListener('click',()=>{const body=collect();if(!body)return;window.open(`https://wa.me/${WA}?text=${encodeURIComponent('Hi Bridgd! New project inquiry:\n\n'+body)}`,'_blank','noopener')});
 })();
 </script>
 </body>
